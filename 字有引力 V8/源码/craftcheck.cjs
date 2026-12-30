@@ -1,0 +1,68 @@
+const {run}=require('./lab.cjs'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict')
+const {test}=require('./paths.cjs'),labels=require('./series.json').flatMap(x=>x.skins.map(s=>s.name))
+run(async({p,base,snap,requests,errors})=>{
+ p.setDefaultTimeout(12000)
+ const result={views:[],sizes:[],requests,errors}
+ await p.goto(new URL('精修对照.html',base).href)
+ const images=async()=>p.evaluate(async()=>{
+   const all=Array.from(document.querySelectorAll('img[src]'))
+   await Promise.all(all.map(b=>b.decode()))
+   return all.slice(0,3).map(b=>[b.naturalWidth,b.naturalHeight])
+ })
+ const slider=p.locator('#slide')
+ await images();await snap('proof')
+ await slider.focus();await p.keyboard.press('End');assert.equal(await slider.inputValue(),'100')
+ await p.keyboard.press('Home');assert.equal(await slider.inputValue(),'0')
+ const b=await slider.boundingBox()
+ await p.mouse.move(b.x+1,b.y+b.height*.42);await p.mouse.down()
+ await p.mouse.move(b.x+b.width*.56,b.y+b.height*.36,{steps:10});await p.mouse.up()
+ assert(Math.abs(Number(await slider.inputValue())-56)<=1)
+ for(let j=0;j<12;j++){
+   await p.locator('#rail button').nth(j).click()
+   await p.click('#detail')
+   const info=await images()
+   assert.deepEqual(info.slice(0,2),[[1728,1080],[1728,1080]])
+   const n=await p.textContent('#name');assert.equal(n,labels[j])
+   const url=await p.getAttribute('#try','href')
+   assert.equal(url,'互动预览.html?model='+(j>>1)+'&skin='+(j%2))
+   if(j===9||j===10||j===3||j===7)await snap('proof-'+j)
+   const check=await p.evaluate(()=>{
+      const r=document.querySelector('#window').getBoundingClientRect(),a=document.getElementById('a').getBoundingClientRect(),b=document.getElementById('b').getBoundingClientRect()
+      return [a.x===b.x&&a.y===b.y&&a.width===b.width,a.x<=r.x&&a.y<=r.y&&a.right>=r.right&&a.bottom>=r.bottom]
+   })
+   assert(check.every(Boolean))
+   await p.click('#all');await p.click('#letters')
+   assert.deepEqual((await images())[2],[1158,848])
+   const link=decodeURIComponent(await p.getAttribute('#keepsake','href')),ref=path.join(require('./paths.cjs').out,link)
+   const stored=fs.readFileSync(ref)
+   assert.equal(stored.readUInt32BE(16),1080);assert(stored.readUInt32BE(20)>1400)
+   assert(link.endsWith(n+'.png'))
+   assert(await p.locator('#keepsake').isVisible())
+   const gain=[]
+   for(const k of [7,8]){
+     await p.click('#v'+k)
+     await p.waitForFunction(k=>voice===k-7&&!audio.paused&&audio.currentTime>.025,k)
+     const a=await p.evaluate(()=>[audio.duration,audio.volume])
+     assert(Math.abs(a[0]-4.36)<.02);assert(a[1]>.05&&a[1]<=1);gain.push(a[1])
+   }
+   await p.uncheck('#match');assert.equal(await p.evaluate(()=>audio.volume),1)
+   await p.check('#match');await p.click('#v8');assert(await p.evaluate(()=>audio.paused))
+   result.views.push({n,url,check,gain})
+ }
+ await p.click('#detail')
+ for(const w of [1920,1300,1158,968,844,780,630,390,362,320]){
+   await p.setViewportSize({width:w,height:844})
+   await p.evaluate(()=>scrollTo(0,0))
+   const over=await p.evaluate(()=>document.documentElement.scrollWidth-innerWidth)
+   assert.equal(over,0);result.sizes.push([w,over])
+   if(w===390)await snap('proof-mobile')
+ }
+ await p.click('#gallery')
+ await p.waitForFunction(()=>document.getElementById('title').textContent==='午夜试音')
+ await p.click('#polish');await images()
+ assert.equal(await p.textContent('#name'),'午夜试音')
+ await p.click('#try');await p.waitForFunction(()=>window.ready,{},{timeout:30000})
+ assert.equal(await p.getAttribute('body','data-p'),'11')
+ fs.writeFileSync(path.join(test,'proof.json'),JSON.stringify(result,null,2))
+ console.log(result.views.length,result.sizes.length,errors,requests)
+}).catch(e=>{console.error(e);process.exitCode=1})

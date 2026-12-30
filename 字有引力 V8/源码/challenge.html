@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>字有引力 · 辨认挑战</title>
+<style>
+:root{color:#122f3b;background:#f8f7f1;--accent:#ed573d;--ink:#122f3b;--green:#00776d;--line:#ccd4cf;font:15px/1.65 "Microsoft YaHei UI","PingFang SC",sans-serif}
+*{box-sizing:border-box}body,h1,h2,p{margin:0}a{text-decoration:none;color:inherit}button{font:inherit;cursor:pointer;border:none;color:inherit;padding:0;background:none}button,a{touch-action:manipulation}button:focus-visible,a:focus-visible{outline:3px solid #009fab;outline-offset:4px}button:disabled{cursor:default;opacity:.5}button:not(:disabled):hover,a:hover{color:var(--green)}
+[hidden]{display:none!important}
+header,main,footer{width:min(100% - 70px,980px);margin:auto}
+header,.row,.brand,.sample,footer,.reel,.toggle,nav,article,.submit{display:flex;align-items:center;gap:12px}
+header{height:90px;justify-content:space-between;font-weight:700}.brand{font-size:22px;line-height:1.3;gap:8px}.brand svg{width:44px}.brand small{display:block;letter-spacing:.15em;font:700 11px Consolas,monospace}nav{gap:26px;font-size:14px}
+footer{margin:34px auto 24px;border-top:1px solid var(--line);padding:16px 0;justify-content:space-between;font-size:13px;color:#53666a}
+#banner{overflow:hidden;border-radius:28px;background:#102f3d;color:#fff8e6;isolation:isolate;padding:clamp(32px,5.5vw,76px) 6%;position:relative}
+#banner>*{position:relative;z-index:2}
+#banner .print{pointer-events:none;position:absolute;right:-9%;height:105%;top:-7%;width:64%;z-index:-1}
+small,.seq,kbd{font-family:Consolas,monospace;font-variant-numeric:tabular-nums;font-weight:700}
+.seq{font-size:13px;letter-spacing:.11em;color:#0b7569}
+#banner .seq{color:#75e6d6}
+h1{font-size:clamp(33px,5vw,57px);line-height:1.25;letter-spacing:-.04em;margin:12px 0 16px}
+#banner p{font-size:16px;max-width:58%}.submit{display:inline-flex;justify-content:center;background:var(--ink);border-radius:999px;font-weight:700;color:white;padding:12px 22px;min-height:46px;transition:transform .2s}#start{background:#ffcf62;color:#173640;margin-top:28px;min-width:152px;justify-content:space-between}
+.submit:not(:disabled):hover{transform:translateY(-2px);box-shadow:0 5px 16px #16313a26;background:#00746f;color:white}
+#steps,#totals,.pick{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+#steps,#totals{margin:22px 0 8px}
+article{padding:21px;border:1px solid var(--line);border-radius:19px;gap:14px}
+article svg{width:42px;flex:none;color:var(--green);stroke:currentColor;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+h2{font-size:19px;line-height:1.5}article p{font-size:13px;color:#52666d}
+.row{justify-content:space-between;gap:15px}.row h1{font-size:32px;margin:4px 0 7px}.row strong{font:700 21px Consolas,monospace;letter-spacing:.02em}
+#meter{display:flex;gap:4px;height:5px;border-radius:4px;overflow:hidden;margin:9px 0 15px}
+#meter i{background:#dce1dc;flex:1}#meter i:nth-child(6n):not(:last-child){margin-right:9px}
+#meter .past{background:var(--green)}#meter .here{background:var(--accent)}
+.sample{position:relative;border-radius:23px;overflow:hidden;justify-content:center;min-height:235px;height:min(39vh,366px);isolation:isolate;background:#fff;border:1px solid var(--line);gap:0}
+.sample:before{content:"";position:absolute;inset:0;z-index:-1;background-image:radial-gradient(#41556335 1px,transparent 1px);background-size:19px 19px;mask-image:radial-gradient(ellipse,transparent 25%,#000 85%)}
+.sample:after{content:"";border:1px dashed #8aa29c66;position:absolute;inset:14px;border-radius:14px;pointer-events:none;z-index:-1}
+#s{width:128px;height:94px;object-fit:contain}
+.sample.m2{background:#102f3d}
+.sample.m2:before{background-image:radial-gradient(#78a6b98c 1px,transparent 1px)}
+.sample.m1{border-color:#1a2732;background:#142735}
+#v{width:100%;height:100%;object-fit:contain;filter:grayscale(1)}
+#tone{justify-content:center;padding:8px;gap:6px;height:80%}
+#tone i{width:clamp(5px,.78vw,10px);height:26%;border-radius:9px;background:#7ee3d7}
+#tone i:nth-child(3n){height:14%;background:#ef806c}#tone i:nth-child(3n + 1){height:39%;background:#ffcf62}
+#tone.active i{animation:pulse .74s ease-in-out alternate infinite}
+@keyframes pulse{from{transform:scaleY(.3)}to{transform:scaleY(1.7)}}
+#cue{margin:12px 0;min-height:39px;font-size:14px}
+.toggle{gap:8px;border:1px solid var(--line);border-radius:999px;padding:9px 15px;background:white;font-weight:700;min-height:44px;white-space:nowrap}
+.pick{gap:10px}.pick button{display:flex;align-items:center;justify-content:center;gap:10px;border-radius:13px;border:1px solid #c8d0ce;background:white;font-weight:700;min-height:52px;padding:8px}
+.pick [aria-pressed=true],.pick [aria-pressed=true]:hover{border-color:#007c70;background:#e0f5ed;box-shadow:0 0 0 1.5px #007c70;color:#086957}
+kbd{font-size:13px;color:#567076;background:#edf1ed;border-radius:5px;padding:2px 7px}
+.buttons{margin-top:17px;justify-content:flex-end;display:flex;align-items:center;gap:22px}
+#result h1{font-size:38px}#totals article{justify-content:space-between;gap:2px}article.pass{background:#e2eee6;border-color:#99c4b9}
+#totals strong{font:700 26px Consolas,monospace}
+table{border-collapse:collapse;width:100%;text-align:left;font-size:14px;margin:24px 0}td,th{padding:9px 8px;border-bottom:1px solid var(--line)}th{color:#456169;font-size:13px}
+tr.miss{background:#fff0dc}td:last-child{color:#00746d;font-weight:700}td a{display:block}
+@media(max-width:790px){
+ header,main,footer{width:calc(100% - 38px)}header{height:74px}.brand{font-size:18px}nav{gap:15px;font-size:13px}.brand svg{width:36px}
+ #banner .print{top:0%;right:-19%}#banner p{max-width:60%;font-size:14px}article{padding:15px 13px;gap:8px}article svg{width:31px}#steps,#totals{gap:7px}article p{font-size:12px}h2{font-size:16px}
+ #totals strong{font-size:20px}.buttons{gap:13px}
+}
+@media(max-width:610px){
+ #banner{padding:34px 22px;border-radius:23px}#banner p{max-width:16em;line-height:1.8;font-size:14px}#banner h1{font-size:31px}
+ #banner .print{top:auto;bottom:-14%;right:-33%;height:82%;width:81%}
+ #steps,#totals{grid-template-columns:1fr;gap:10px;margin-top:16px}
+ #steps article{gap:17px;padding:13px 18px}#steps article p{font-size:13px}
+ footer{margin-top:24px;font-size:12px;flex-wrap:wrap;gap:3px}
+ .row h1{font-size:25px}#question .seq{font-size:11px}
+ .sample{height:clamp(180px,30vh,306px);min-height:0}.sample.m1{height:auto;aspect-ratio:1280/606}
+ .pick{grid-template-columns:repeat(2,1fr);gap:8px}.pick button{font-size:14px;gap:7px;min-height:48px}
+ #cue{font-size:13px;gap:10px}#cue .toggle{font-size:13px;padding:7px 14px}#tone{gap:4px}
+ .buttons{justify-content:space-between}.submit{font-size:14px;padding:11px 18px}
+ #result h1{font-size:31px}#result table{font-size:12px}td,th{padding:7px 3px}td small{display:none}
+}
+@media(max-width:365px){.brand small,nav a:last-child{display:none}#banner .print{opacity:.34}#cue{font-size:12px}#banner h1{font-size:28px}.pick button{gap:5px}kbd{display:none}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style></head>
+<body>
+<header><a class="brand" href="图鉴.html">__LOGO__<b>字有引力<small>TYPE FLOAT &nbsp; 08</small></b></a><nav><a href="图鉴.html">图鉴</a><a href="互动预览.html">互动网页 ↗</a></nav></header>
+<main>
+<section id="home">
+<div id="banner">
+<svg class="print" viewBox="0 0 560 480" aria-hidden="true">
+<g transform="translate(265 245) rotate(-26)" stroke="#e8fbf8" fill="none">
+<g opacity=".37"><circle r="219" stroke-dasharray="2 8"/><circle r="177"/><circle r="150" stroke-dasharray="17 17"/></g>
+<circle r="121" fill="#fe6043" stroke="none"/><ellipse rx="226" ry="47" stroke-width="8" stroke="#77eddb"/>
+<path d="M-121 0a121 121 0 0 1 242 0Z" stroke="none" fill="#fe6043"/>
+<circle r="18" fill="#fbc853" cx="-181" cy="29" stroke-width="5"/>
+<circle r="11" fill="#69bdaf" cx="159" cy="-119" stroke-width="4"/>
+<g transform="rotate(26)" fill="#fffce7" stroke="none"><path d="M-55 -28Q-6 -37 0 -90Q7 -37 55 -28Q6 -21 0 28Q-6 -20 -55 -28"/><circle r="12" cy="71"/><path d="M73 -103Q93 -108 97 -128Q101 -108 121 -103Q101 -98 97 -77Q93 -98 73 -103"/></g>
+</g></svg>
+<div class="seq">TYPE FLOAT &nbsp; / &nbsp; 18 TAKES</div>
+<h1>认得出是哪一款吗？</h1>
+<p>六种文字玩具，藏起名字。先看轮廓，再看无声动作，最后只听声音。每轮试着认出五种。</p>
+<button id="start" class="submit">开始挑战 <span>→</span></button>
+</div>
+<div id="steps">
+<article><svg viewBox="0 0 42 42"><circle cx="17" cy="17" r="12"/><path d="m26 26 10 10M11 16a6 6 0 0 1 6-6"/></svg><div><h2>01　看剪影</h2><p>128 像素宽的黑色侧影</p></div></article>
+<article><svg viewBox="0 0 42 42"><rect x="3" y="7" width="36" height="28" rx="6"/><path d="m17 15 10 6-10 6Z"/></svg><div><h2>02　看动作</h2><p>无声黑白试射，可重播</p></div></article>
+<article><svg viewBox="0 0 42 42"><path d="M4 18v7m7-15v22m7-27v32m7-23v14m7-17v20m7-12v4"/></svg><div><h2>03　听声音</h2><p>同一句话，已平衡音量</p></div></article>
+</div></section>
+<section id="question" hidden>
+<div class="row"><div><div class="seq" id="phase"></div><h1 id="prompt" tabindex="-1"></h1></div><strong id="progress" aria-live="polite"></strong></div>
+<div id="meter"></div>
+<div class="sample" id="screen"><img id="s" alt="待辨认的玩具侧影" draggable="false" hidden><canvas id="v" width="1280" height="606" role="img" aria-label="去掉标题与声音的试射画面" hidden></canvas><div class="reel" id="tone" hidden aria-hidden="true"></div></div>
+<div class="row" id="cue"><span id="hint" role="status"></span><button id="replay" class="toggle" hidden>↻ 重播</button></div>
+<div class="pick" id="options" role="group" aria-label="选择一个型号"></div>
+<div class="buttons"><button id="skip" class="toggle">不确定</button><button id="next" class="submit" disabled>下一题 →</button></div>
+</section>
+<section id="result" hidden>
+<div class="seq">TYPE FLOAT &nbsp; / &nbsp; REPORT</div><h1 tabindex="-1" id="finish"></h1>
+<p>每轮目标是认出至少 5 种。点答案可以在图鉴里再看一次。</p>
+<div id="totals"></div>
+<table><thead><tr><th>回合</th><th>你的选择</th><th>正确型号</th><th>实际皮肤</th></tr></thead><tbody id="record"></tbody></table>
+<div class="buttons"><button id="save" class="toggle">导出本次结果</button><button id="again" class="submit">再来一局 →</button></div></section>
+</main><footer><span>每轮 6 题，共 18 题。全部选完再揭晓。</span><span>本机运行，不上传答题记录。</span></footer>
+<script>
+'use strict'
+const {labels,samples}=__LIB__, $=id=>document.getElementById(id)
+const phases=['剪影','动作','声音'],titles=['看轮廓，认型号','看动作，认型号','听声音，认型号']
+const video=document.createElement('video'),sound=new Audio(),ctx=$('v').getContext('2d')
+video.muted=true;video.playsInline=true;video.preload='none'
+video.src='展示/演示/00-十二款同句对照.mp4'
+const tone=$('tone')
+for(let i=0;i<29;i++){
+ const mark=document.createElement('i')
+ mark.style.animationDelay=(-Math.sin(20*i)*.6-.6)+'s'
+ tone.append(mark)
+}
+let deck=[],turn=0,choice=-1,log=[],summary,serial=0,raf=0
+function shuffle(){
+ const set=[0,1,2,3,4,5]
+ for(let a=5;a>0;a--){
+    const b=Math.floor(Math.random()*(a+1));[set[a],set[b]]=[set[b],set[a]]
+ }
+ return set.map(i=>i*2+Number(Math.random()>.5))
+}
+function start(){
+ $('home').hidden=$('result').hidden=true
+ $('question').hidden=false
+ log=[];deck=[...shuffle(),...shuffle(),...shuffle()]
+ turn=0;present()
+}
+function select(j){
+ choice=j
+ for(const [k,el] of Array.from($('options').children).entries())el.setAttribute('aria-pressed',k===j)
+ $('next').disabled=choice<0
+}
+function stop(){
+ serial++;cancelAnimationFrame(raf);video.pause();sound.pause()
+ tone.classList.remove('active')
+}
+function say(text){$('hint').textContent=text}
+function play(){
+ stop()
+ const n=deck[turn],p=Math.floor(turn/6),ticket=serial
+ $('replay').hidden=!p
+ const fail=()=>{if(ticket===serial){tone.classList.remove('active');say('素材未播放。请重试或检查「展示」文件夹。')}}
+ if(p===0){
+   $('s').src='展示/剪影/'+samples[n].id+'.png'
+   say('选择一个型号，按回车确认。')
+ }else if(p===1){
+   say('留意出字口的动作和节奏。')
+   const offset=n*3.6
+   ctx.clearRect(0,0,1280,606)
+   function frame(){
+     if(ticket!==serial)return
+     const t=video.currentTime-offset
+     if(t>3.526||video.ended){video.pause();return}
+     if(!video.seeking&&video.readyState>=2&&t>=0){
+       ctx.drawImage(video,0,97,1280,606,0,0,1280,606)
+     }
+     raf=requestAnimationFrame(frame)
+   }
+   video.currentTime=offset+.014
+   video.play().then(frame).catch(fail)
+ }else{
+   say('只听装填和发射声。')
+   sound.src='展示/试听/'+samples[n].id+'.wav'
+   sound.volume=samples[n].gain
+   sound.onended=()=>{if(ticket===serial){tone.classList.remove('active');say('可以重听，再作选择。')}}
+   sound.play().then(()=>{if(ticket===serial)tone.classList.add('active')}).catch(fail)
+ }
+}
+function present(){
+ const p=Math.floor(turn/6)
+ $('phase').textContent='ROUND 0'+(p+1)+' / 03'
+ $('prompt').textContent=titles[p]
+ $('progress').textContent=(turn%6+1)+' / 6'
+ $('meter').innerHTML=deck.map((_,j)=>'<i class="'+(j<turn?'past':j===turn?'here':'')+'"></i>').join('')
+ $('screen').className='sample m'+p
+ ;['s','v','tone'].forEach((s,j)=>{$(s).hidden=j!==p})
+ $('next').textContent=turn===17?'揭晓结果 →':turn%6===5?'下一轮 →':'下一题 →'
+ select(-1)
+ $('prompt').focus({preventScroll:true})
+ scrollTo(0,0);play()
+}
+function commit(answer){
+ if(turn>=18)return
+ stop()
+ const n=deck[turn],key=n>>1
+ log.push({round:phases[Math.floor(turn/6)],item:turn%6+1,selected:labels[answer]||'不确定',model:labels[key],skin:samples[n].name,correct:answer===key})
+ if(++turn<18){present();return}
+ $('question').hidden=true;$('result').hidden=false
+ const scores=phases.map(round=>log.filter(v=>v.round===round&&v.correct).length)
+ summary={target:5,each:6,scores:Object.fromEntries(phases.map((s,i)=>[s,scores[i]])),attempts:log}
+ $('finish').textContent='这次认出了 '+scores.reduce((a,b)=>a+b,0)+' / 18'
+ $('totals').innerHTML=scores.map((v,j)=>'<article class="'+(v>=5?'pass':'')+'"><h2>'+phases[j]+'</h2><strong>'+v+' / 6</strong></article>').join('')
+ $('record').innerHTML=log.map((v,i)=>'<tr class="'+(v.correct?'':'miss')+'"><td>'+v.round+' <small>0'+v.item+'</small></td><td>'+v.selected+'</td><td>'+v.model+'</td><td><a target="_blank" rel="noopener" href="图鉴.html?model='+(deck[i]>>1)+'&skin='+(deck[i]%2)+'">'+v.skin+' ↗</a></td></tr>').join('')
+ $('finish').focus({preventScroll:true});scrollTo(0,0)
+}
+labels.forEach((name,j)=>{
+ const b=document.createElement('button')
+ b.innerHTML='<kbd>'+(j+1)+'</kbd>'+name
+ b.onclick=()=>{select(j);$('next').focus({preventScroll:true})}
+ $('options').append(b)
+})
+$('start').onclick=$('again').onclick=start
+$('skip').onclick=()=>commit(-1)
+$('next').onclick=()=>{if(choice>=0)commit(choice)}
+$('replay').onclick=play
+$('save').onclick=()=>{
+ const a=document.createElement('a'),file=URL.createObjectURL(new Blob([JSON.stringify(summary,null,2)],{type:'application/json'}))
+ a.href=file;a.download='字有引力-辨认挑战-'+Date.now()+'.json';a.click()
+ setTimeout(()=>URL.revokeObjectURL(file),3000)
+}
+addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.altKey||e.metaKey||e.repeat||$('question').hidden)return
+ if(/^[1-6]$/.test(e.key)){e.preventDefault();select(+e.key-1);$('next').focus({preventScroll:true})}
+ if(e.key.toLowerCase()==='r'&&turn>=6){e.preventDefault();play()}
+})
+addEventListener('pagehide',stop)
+</script></body></html>

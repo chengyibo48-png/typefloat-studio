@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>字有引力 · 精修对照</title>
+<style>
+:root{--ink:#142e39;--paper:#f8f7f2;--sea:#006964;--accent:#f26245;--line:#ced6d5;--mono:Consolas,monospace}
+*{box-sizing:border-box}body{margin:auto;max-width:1530px;padding:0 clamp(18px,4.15vw,75px) 38px;background:var(--paper);color:var(--ink);font:15px/1.63 "Microsoft YaHei","PingFang SC",system-ui,sans-serif}
+button,a,input{color:inherit;font:inherit}button,a{border:0;background:none;text-decoration:none;cursor:pointer;font-weight:700;padding:0}
+button:hover,a:hover{color:var(--sea)}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #ec6843;outline-offset:4px}[hidden]{display:none!important}
+header,nav,.brand,.bar,.audio,.top,.choices,.samples,.links{display:flex;align-items:center;gap:18px}
+header,.top,.bar,.choices,.audio{justify-content:space-between}header{height:90px}.brand{gap:9px;line-height:1.33;font-size:22px}.brand small{display:block;font:bold 11px var(--mono);letter-spacing:.135em}#mark{width:46px;height:46px}
+nav{gap:clamp(17px,3vw,40px);font-size:14px}.start{padding:10px 21px;border-radius:40px;background:var(--ink);color:white}.start:hover{background:var(--sea);color:white}
+main{display:grid;grid-template-columns:minmax(0,1.93fr) minmax(305px,1fr);gap:clamp(28px,3.8vw,68px);align-items:center}
+section{min-width:0}figure{margin:0}#window{isolation:isolate;position:relative;overflow:hidden;aspect-ratio:1.6;background:var(--shade);border-radius:22px;--cut:45%}
+.layer{position:absolute;inset:0;background:var(--shade)}
+.layer img{position:absolute;max-width:none;height:auto;width:100%;pointer-events:none;user-select:none;filter:drop-shadow(0 15px 13px #0e1f343d)}
+#prior{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}.badge{position:absolute;border:1px solid #ffffff84;font:700 13px var(--mono);letter-spacing:.04em;color:white;background:#0e293cdd;border-radius:40px;top:16px;padding:6px 11px;z-index:2}
+#old{left:16px}#fresh{right:16px;color:var(--ink);background:#fffff3ed}
+#divider{position:absolute;left:var(--cut);height:100%;top:0;width:2px;transform:translateX(-50%);background:white;box-shadow:0 0 3px #142a4859}
+#divider span{position:absolute;left:50%;top:52%;transform:translate(-50%,-50%);border-radius:50%;width:40px;height:40px;background:white;display:grid;place-items:center;box-shadow:0 4px 17px #142c3e42}
+#slide{position:absolute;appearance:none;inset:0;opacity:0;margin:0;width:100%;height:100%;cursor:ew-resize;touch-action:pan-y;z-index:3}
+#slide::-webkit-slider-thumb{appearance:none;width:1px;height:44px}
+#window:focus-within{outline:3px solid #058e85;outline-offset:4px}
+#read{position:absolute;width:100%;height:100%;inset:0;background:#132737;display:grid;place-items:center}
+#read img{width:100%;height:100%;object-fit:contain;position:absolute}#read span{position:absolute;bottom:14px;right:14px;color:#fff;background:#0b2135d9;border-radius:6px;padding:5px 10px;font-size:12px}
+.bar{font-size:13px;gap:13px;margin-top:16px}.bar p{margin:0;color:#496068}.links{gap:4px;background:#e6eae5;padding:4px;border-radius:40px}.links button{padding:7px 16px;border-radius:22px;white-space:nowrap}
+.links button[aria-pressed=true]{background:#fff;box-shadow:0 2px 7px #142c3e1a;color:var(--sea)}
+.top{font-size:14px;color:var(--sea);font-weight:bold}.top i{height:1px;background:currentColor;flex:1;opacity:.5}.top b{font:700 14px var(--mono);letter-spacing:.09em}
+h1{margin:9px 0 18px;font-size:clamp(34px,3.42vw,52px);line-height:1.24;letter-spacing:.025em}h2,h3{font-size:18px;margin:0}h3{margin:0 0 6px;font-size:17px}p{margin:5px 0 0;text-wrap:pretty}
+#look,#hear{color:#425762}#sound{border-top:1px solid var(--line);margin-top:20px;padding-top:16px}.audio{gap:5px}.audio label{display:flex;align-items:center;gap:4px;font-size:12px;color:#466069;cursor:pointer}
+input[type=checkbox]{margin:0;accent-color:var(--sea);width:15px;height:15px}.samples{margin-top:15px;gap:10px}.samples button{border:1px solid #c4cecc;flex:1;border-radius:25px;min-height:43px;font-size:14px;display:flex;align-items:center;justify-content:center;gap:8px}
+.samples button:before{content:"";width:0;height:0;border-top:6px solid transparent;border-bottom:6px solid transparent;border-left:9px solid currentColor}
+.samples button[aria-pressed=true]{color:#fff;background:var(--sea);border-color:var(--sea)}
+.samples button[aria-pressed=true]:before{width:9px;height:9px;background:#fff;border:0}
+#keepsake{display:inline-flex;align-items:center;color:var(--sea);line-height:28px;font-size:14px;border-bottom:1px solid #90beb5}#err{font-size:12px;color:#9d2944}#inks{display:flex;gap:6px;margin:15px 0}#inks i{display:block;width:46px;height:12px;border-radius:4px;border:1px solid #14263426}
+.choices{margin:31px 0 14px}.choices small{font:700 13px var(--mono);letter-spacing:.08em;color:#536971}
+#rail{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(6px,.76vw,15px)}#rail button{display:grid;gap:6px;font-size:13px;font-weight:600;justify-items:center;line-height:1.5}
+#rail img{display:block;width:100%;aspect-ratio:1.44;object-fit:contain;padding:3px;border-radius:11px}
+#rail button[aria-pressed=true] img{outline:3px solid var(--sea);outline-offset:2px}#rail button[aria-pressed=true]{color:var(--sea);font-weight:900}
+footer{border-top:1px solid var(--line);padding:18px 0 0;margin:26px 0 0;color:#4f6267;font-size:13px}
+@media(max-width:1160px){.bar{flex-wrap:wrap;gap:6px}#rail{grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}#rail button{gap:4px}.bar p{font-size:12px}#rail img{max-height:97px}.samples{gap:8px}body{font-size:14px}main{grid-template-columns:minmax(0,1.7fr) minmax(296px,1fr)}}
+@media(max-width:840px){main{display:flex;flex-direction:column;align-items:stretch;gap:21px}header{height:76px}section{max-width:none}.top{gap:12px}.links button{padding:8px 13px}h1{font-size:32px;margin:6px 0 10px}.choices{margin-top:27px}#sound{margin-top:16px;padding-top:13px}}
+@media(max-width:604px){header{height:69px}.brand{gap:5px;font-size:17px}#mark{width:33px;height:33px}.brand small{font-size:9px}.start{padding:8px 14px}nav{font-size:13px;gap:13px}#window{border-radius:15px}.badge{top:10px;font-size:11px;padding:4px 9px}#old{left:10px}#fresh{right:10px}#divider span{height:33px;width:33px}.bar{margin-top:10px;justify-content:center}.bar p{width:100%;text-align:center}#rail{grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}#rail button{font-size:12px}#read span{font-size:10px;padding:4px 6px;bottom:6px;right:6px}#rail img{border-radius:8px}}
+@media(max-width:354px){.start{padding:8px 10px}.links button{padding:7px 11px}.brand{font-size:15px}#mark{width:28px}nav{gap:9px}.samples button{font-size:13px}.top{font-size:12px}}
+</style></head>
+<body><header>
+<a class="brand" href="图鉴.html">__LOGO__<b>字有引力<small>TYPE FLOAT　08</small></b></a>
+<nav><a id="gallery" href="图鉴.html">图鉴</a><a class="start" id="try" href="互动预览.html">试玩这款 ↗</a></nav></header>
+<main>
+<figure>
+<div id="window">
+<div id="compare">
+<div class="layer"><img id="b" alt="V8 精修棚拍"></div>
+<div class="layer" id="prior"><img id="a" alt="V7 原版棚拍"></div>
+<div id="divider"><span><svg viewBox="0 0 28 18" width="24" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 4 9l5 5M19 4l5 5-5 5"/></svg></span></div>
+<span class="badge" id="old">V7 原版</span><span class="badge" id="fresh">V8 精修</span>
+<input type="range" min="0" max="100" value="44" id="slide" aria-label="调节原版所占宽度，最左侧显示全部精修版">
+</div>
+<a id="read" href="#" target="_blank" rel="noopener" hidden><img id="paper" alt="一百字落稳后的实机画面"><span>查看原图 ↗</span></a>
+</div>
+<figcaption class="bar">
+<div class="links" role="group" aria-label="对照范围"><button id="all">整机</button><button id="detail">局部特写</button><button id="letters">百字排版</button></div>
+<p id="hint">左右拖动分界线，对比同一位置。</p>
+</figcaption></figure>
+<section>
+<div class="top"><b id="id"></b><i></i><span id="type"></span> · 精修对照</div>
+<h1 aria-live="polite" id="name"></h1>
+<h3 id="focus"></h3><p id="look"></p><div id="inks" hidden></div>
+<a id="keepsake" href="#" target="_blank" rel="noopener" hidden>看这款的百字字卡 ↗</a>
+<div id="sound">
+<div class="audio"><h3>听同一句话</h3><label><input id="match" type="checkbox" checked>平衡音量</label></div>
+<p id="hear"></p>
+<div class="samples"><button id="v7" aria-pressed="false">听 V7 原版</button><button id="v8" aria-pressed="false">听 V8 精修</button></div>
+<p role="status" id="err"></p></div>
+</section></main>
+<div class="choices"><h2>十二款细节</h2><small>V7　／　V8</small></div>
+<div id="rail" role="group" aria-label="选择枪型和皮肤"></div>
+<footer>两段录音都用「今天就到这里！」。开启平衡音量时，播放器仅调低这对录音中电平较高的一段。百字排版来自 V8 网页的实际画面。</footer>
+<script>
+const {plates,thumbs}=__LIB__
+const $=id=>document.getElementById(id),put=(id,s)=>$(id).textContent=s,pressed=(n,v)=>n.setAttribute('aria-pressed',String(v))
+const colors=['d6f0ee','e5c898','d0faf0','9ea6d7','fae6c4','c8e6f3','93b9d0','e7bf9d','f6d5d2','cee1cd','f0cea0','9e97bc']
+const params=new URLSearchParams(location.search)
+let active=params.has('model')&&/^[0-5]$/.test(params.get('model'))?+params.get('model')*2+(params.get('skin')==='1'?1:0):7
+let mode='detail',voice=-1,seq=0
+const audio=new Audio()
+const shade=j=>'radial-gradient(ellipse at 42% 28%,#fff8e7 0%,#'+colors[j]+' 73%,#'+colors[j]+' 100%)'
+function labels(){
+ for(let i=0;i<2;i++){let id=i?'v8':'v7';pressed($(id),voice===i);put(id,voice===i?'停止试听':i?'听 V8 精修':'听 V7 原版')}
+}
+function stop(){seq++;audio.pause();voice=-1;labels();put('err','')}
+function gain(){if(voice>=0)audio.volume=$('match').checked?plates[active].gain[voice]:1}
+async function hear(n){
+ if(n===voice){stop();return}
+ stop()
+ const id=seq
+ voice=n;gain();labels()
+ audio.src='展示/'+(n?'试听':'原版')+'/'+plates[active].id+'.wav'
+ try{await audio.play()}catch(e){if(seq===id&&e.name!=='AbortError'){stop();put('err','无法试听，请确认展示文件夹与本页保存在一起。')}}
+}
+audio.onended=()=>{if(audio.ended)stop()};window.addEventListener('pagehide',stop)
+$('match').onchange=gain;$('v7').onclick=()=>hear(0);$('v8').onclick=()=>hear(1)
+function slide(){
+ const v=Number($('slide').value)
+ $('window').style.setProperty('--cut',v+'%')
+ $('old').hidden=v<18;$('fresh').hidden=v>82
+ $('slide').setAttribute('aria-valuetext','原版 '+v+'%，精修版 '+(100-v)+'%')
+}
+$('slide').oninput=slide
+function view(key){
+ mode=key
+ const p=plates[active],long=key==='letters'
+ $('compare').hidden=long;$('read').hidden=!long;$('inks').hidden=!long;$('keepsake').hidden=!long
+ for(const k of ['all','detail','letters'])pressed($(k),key===k)
+ if(long){
+   const src='展示/长文/'+p.id+'.png'
+   $('paper').src=src;$('read').href=src;$('keepsake').href='展示/字卡/'+p.id+'.png'
+   put('focus',p.ink.title);put('look',p.ink.rule+' '+p.ink.finish)
+   $('inks').replaceChildren(...p.ink.colors.map(c=>{const i=document.createElement('i');i.style.background='#'+c;i.title='#'+c;return i}))
+   put('hint','点开大图，查看 100 字的断句与配色。')
+ }else{
+   const [x,y,w]=key==='detail'?p.frame:[0,0,1728,1080],h=w/1.6
+   for(const id of ['a','b'])Object.assign($(id).style,{left:(-100*x/w)+'%',top:(-100*y/h)+'%',width:(1728*100/w)+'%'})
+   put('focus',p.focus);put('look',p.look);put('hint','左右拖动分界线，对比同一位置。')
+ }
+}
+for(const k of ['all','detail','letters'])$(k).onclick=()=>view(k)
+function pick(j,scroll=false){
+ stop();active=j
+ const p=plates[j],[code,type,name]=p.id.split('-'),q='?model='+(j>>1)+'&skin='+(j%2)
+ $('a').src='展示/原版/'+p.id+'.png';$('b').src='展示/摄影棚/'+p.id+'.png'
+ $('window').style.setProperty('--shade',shade(j));$('try').href='互动预览.html'+q;$('gallery').href='图鉴.html'+q
+ put('name',name);put('type',type);put('id',code);put('hear',p.listen)
+ Array.from($('rail').children).forEach((b,k)=>pressed(b,k===j))
+ $('slide').value=44;slide();view(mode)
+ if(scroll&&innerWidth<841)document.querySelector('main').scrollIntoView({block:'start'})
+}
+plates.forEach((p,j)=>{
+ const b=document.createElement('button'),img=document.createElement('img')
+ const [id,type,title]=p.id.split('-')
+ img.alt='';img.src=thumbs[j];img.style.background=shade(j)
+ b.append(img,title);b.title=id+'  '+type+' · '+title;b.setAttribute('aria-label',b.title)
+ b.onclick=()=>pick(j,true);$('rail').append(b)
+})
+pick(active)
+</script></body></html>

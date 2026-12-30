@@ -1,0 +1,396 @@
+{
+ "size": [
+  1158,
+  848
+ ],
+ "text": "今天我决定准时下班。把没写完的清单折成纸飞机，从工位飞出去，经过楼下的花店、傍晚的电车，最后停在海边。海风替我翻开那张纸，上面只剩一行字。今晚的任务，是和朋友慢慢吃一顿饭，再看一场没有截止日期的日落。",
+ "rows": [
+  {
+   "j": 0,
+   "dpr": 1.24,
+   "frames": 610,
+   "intervalMs": [
+    18.2,
+    30.7,
+    38.2
+   ],
+   "gapMs": [
+    101,
+    199.1,
+    265.4
+   ],
+   "minGapMs": 66.8,
+   "preparationMs": 51.2,
+   "firstMs": 152.3,
+   "totalMs": 11600,
+   "calls": [
+    101,
+    101,
+    101
+   ],
+   "triangles": [
+    151435,
+    151735,
+    151803
+   ],
+   "voices": 13,
+   "ordered": true,
+   "tones": 100
+  },
+  {
+   "j": 1,
+   "dpr": 1.24,
+   "frames": 557,
+   "intervalMs": [
+    21.1,
+    31.9,
+    41.2
+   ],
+   "gapMs": [
+    101.9,
+    216.5,
+    265.9
+   ],
+   "minGapMs": 46.8,
+   "preparationMs": 33.1,
+   "firstMs": 155.7,
+   "totalMs": 11578,
+   "calls": [
+    133,
+    133,
+    133
+   ],
+   "triangles": [
+    202164,
+    202520,
+    202660
+   ],
+   "voices": 20,
+   "ordered": true,
+   "tones": 100
+  },
+  {
+   "j": 2,
+   "dpr": 1.24,
+   "frames": 415,
+   "intervalMs": [
+    30.2,
+    44.1,
+    52.2
+   ],
+   "gapMs": [
+    97.5,
+    216.3,
+    259.3
+   ],
+   "minGapMs": 49.2,
+   "preparationMs": 87.9,
+   "firstMs": 220,
+   "totalMs": 11659,
+   "calls": [
+    98,
+    98,
+    98
+   ],
+   "triangles": [
+    138866,
+    139224,
+    139384
+   ],
+   "voices": 20,
+   "ordered": true,
+   "tones": 100
+  },
+  {
+   "j": 3,
+   "dpr": 1.24,
+   "frames": 410,
+   "intervalMs": [
+    31.1,
+    45,
+    51.3
+   ],
+   "gapMs": [
+    103.8,
+    202,
+    281.3
+   ],
+   "minGapMs": 49.8,
+   "preparationMs": 9.3,
+   "firstMs": 158.4,
+   "totalMs": 11758,
+   "calls": [
+    110,
+    110,
+    110
+   ],
+   "triangles": [
+    146706,
+    147464,
+    147656
+   ],
+   "voices": 20,
+   "ordered": true,
+   "tones": 100
+  },
+  {
+   "j": 4,
+   "dpr": 1.24,
+   "frames": 616,
+   "intervalMs": [
+    16.9,
+    28.6,
+    34.9
+   ],
+   "gapMs": [
+    91.3,
+    207.7,
+    271
+   ],
+   "minGapMs": 57.9,
+   "preparationMs": 20.7,
+   "firstMs": 135.7,
+   "totalMs": 11124,
+   "calls": [
+    94,
+    94,
+    94
+   ],
+   "triangles": [
+    101081,
+    101141,
+    101161
+   ],
+   "voices": 20,
+   "ordered": true,
+   "tones": 100
+  },
+  {
+   "j": 5,
+   "dpr": 1.24,
+   "frames": 585,
+   "intervalMs": [
+    19.7,
+    30.2,
+    38
+   ],
+   "gapMs": [
+    104.1,
+    218.1,
+    289.5
+   ],
+   "minGapMs": 53.2,
+   "preparationMs": 35.4,
+   "firstMs": 182.3,
+   "totalMs": 11548,
+   "calls": [
+    102,
+    102,
+    102
+   ],
+   "triangles": [
+    113699,
+    113831,
+    113891
+   ],
+   "voices": 20,
+   "ordered": true,
+   "tones": 100
+  },
+  {
+   "j": 6,
+   "dpr": 1.24,
+   "frames": 548,
+   "intervalMs": [
+    21.4,
+    34.4,
+    43
+   ],
+   "gapMs": [
+    99.9,
+    202.8,
+    261.6
+   ],
+   "minGapMs": 67.6,
+   "preparationMs": 4.7,
+   "firstMs": 225.3,
+   "totalMs": 11643,
+   "calls": [
+    94,
+    94,
+    94
+   ],
+   "triangles": [
+    141040,
+    141202,
+    141250
+   ],
+   "voices": 20,
+   "ordered": true,
+   "tones": 100
+  },
+  {
+   "j": 7,
+   "dpr": 1.24,
+   "frames": 435,
+   "intervalMs": [
+    27.3,
+    42.3,
+    50.4
+   ],
+   "gapMs": [
+    102.6,
+    201.2,
+    280.6
+   ],
+   "minGapMs": 42.7,
+   "preparationMs": 7.2,
+   "firstMs": 249.1,
+   "totalMs": 11749,
+   "calls": [
+    120,
+    120,
+    120
+   ],
+   "triangles": [
+    145470,
+    145790,
+    145870
+   ],
+   "voices": 20,
+   "ordered": true,
+   "tones": 100
+  },
+  {
+   "j": 8,
+   "dpr": 1.24,
+   "frames": 616,
+   "intervalMs": [
+    19.9,
+    31.7,
+    38.1
+   ],
+   "gapMs": [
+    99.9,
+    231.5,
+    300.3
+   ],
+   "minGapMs": 48.4,
+   "preparationMs": 29.4,
+   "firstMs": 181.9,
+   "totalMs": 11641,
+   "calls": [
+    115,
+    115,
+    115
+   ],
+   "triangles": [
+    179945,
+    180313,
+    180405
+   ],
+   "voices": 20,
+   "ordered": true,
+   "tones": 100
+  },
+  {
+   "j": 9,
+   "dpr": 1.24,
+   "frames": 396,
+   "intervalMs": [
+    26.6,
+    50.2,
+    61.7
+   ],
+   "gapMs": [
+    101.5,
+    201.7,
+    268.9
+   ],
+   "minGapMs": 43.3,
+   "preparationMs": 7,
+   "firstMs": 182.3,
+   "totalMs": 11494,
+   "calls": [
+    92,
+    92,
+    92
+   ],
+   "triangles": [
+    144971,
+    145387,
+    145527
+   ],
+   "voices": 20,
+   "ordered": true,
+   "tones": 100
+  },
+  {
+   "j": 10,
+   "dpr": 1.24,
+   "frames": 683,
+   "intervalMs": [
+    16.7,
+    24.9,
+    31.1
+   ],
+   "gapMs": [
+    112.6,
+    209.8,
+    288.3
+   ],
+   "minGapMs": 66.3,
+   "preparationMs": 23.9,
+   "firstMs": 194.1,
+   "totalMs": 11821,
+   "calls": [
+    97,
+    97,
+    97
+   ],
+   "triangles": [
+    153634,
+    154120,
+    154346
+   ],
+   "voices": 20,
+   "ordered": true,
+   "tones": 100
+  },
+  {
+   "j": 11,
+   "dpr": 1.24,
+   "frames": 603,
+   "intervalMs": [
+    17,
+    33.7,
+    42.3
+   ],
+   "gapMs": [
+    105.8,
+    205.9,
+    283.7
+   ],
+   "minGapMs": 49.5,
+   "preparationMs": 24,
+   "firstMs": 181,
+   "totalMs": 11878,
+   "calls": [
+    127,
+    127,
+    127
+   ],
+   "triangles": [
+    192187,
+    192291,
+    192315
+   ],
+   "voices": 20,
+   "ordered": true,
+   "tones": 100
+  }
+ ],
+ "browser": "158.0.8127.109",
+ "errors": [],
+ "requests": []
+}

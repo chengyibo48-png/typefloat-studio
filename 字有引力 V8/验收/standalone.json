@@ -1,0 +1,14 @@
+{
+ "focus": "stage",
+ "shortcut": true,
+ "debug": false,
+ "isolatedFiles": 1,
+ "defaultSkin": "02B",
+ "chosen": "04B",
+ "first": "今天就准时下班，去看看海边的晚霞！",
+ "last": "晚安，月亮。",
+ "quiet": true,
+ "errors": [],
+ "requests": [],
+ "extra": []
+}
