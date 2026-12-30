@@ -1,0 +1,30 @@
+# Nested repository and local hosting metadata
+**/.git/
+_git-upload/
+**/.openai/
+**/.sites-checkout/
+
+# Local runtimes and installed dependencies
+_studio/runtime/
+_studio/viewer/node_modules/
+**/node_modules/
+
+# Temporary scratch data and generated test captures
+_tmp/
+tmp/
+**/源码/test/
+**/__pycache__/
+*.py[cod]
+*.blend1
+*.tmp
+
+# Operating-system and editor files
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
+
+# Site source has its own unrelated Git metadata; the packaged site is kept under 分享/网页发布包
+字有引力 V9.5/站点/
+
+_git-upload-split/
