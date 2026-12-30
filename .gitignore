@@ -31,10 +31,13 @@ _git-upload-split/
 
 # Legacy copies kept locally as backups, excluded from the current repository
 字有引力 V7/
-字有引力 V8/.agents/
+字有引力 V8/
+.agents/
 skills-lock.json
 游戏制作-Skills第二轮选用指南.md
 字有引力-3D吐槽枪-Skills选用指南.md
 字有引力-发布会式横屏-30秒.mp4
 字有引力-实机演示-30秒.mp4
+
+
 
