@@ -1,0 +1,20 @@
+{
+  "method": "Automated media/navigation check only. No human recognition results.",
+  "widths": [
+    1158,
+    818,
+    612,
+    420,
+    390,
+    360,
+    320
+  ],
+  "images": 6,
+  "silent": 6,
+  "sounds": 6,
+  "scoring": true,
+  "exported": true,
+  "replay": true,
+  "errors": [],
+  "requests": []
+}

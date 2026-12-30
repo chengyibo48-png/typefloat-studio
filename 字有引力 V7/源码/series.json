@@ -1,0 +1,740 @@
+[
+  {
+    "index": 0,
+    "name": "星邮航线",
+    "kind": "邮戳转轮短枪",
+    "motto": "每一句都要盖过邮戳，才算寄出。",
+    "timing": [
+      158,
+      186,
+      155,
+      174,
+      211,
+      1.45,
+      255
+    ],
+    "sign": "转轮跳格，邮戳落印",
+    "pattern": "咔哒 · 嗒嗒 · 啪",
+    "skins": [
+      {
+        "name": "晴空首航",
+        "colors": [
+          "F9EBCF",
+          "153849",
+          "F05147",
+          "20BBAF",
+          "E8AA54",
+          "122638",
+          "FFC337",
+          "72EFDD",
+          "FF8356",
+          "14646A"
+        ],
+        "finish": [
+          "ceramic",
+          "velvet",
+          "lacquer",
+          "resin",
+          "brass",
+          "dark",
+          "paint"
+        ],
+        "letters": [
+          "F35457",
+          "FFB539",
+          "2FE0C0",
+          "FF6994",
+          "91EDDF",
+          "FFDC55"
+        ],
+        "bg": [
+          "E2F2EA",
+          "FFF7DE",
+          "B1D1D6"
+        ],
+        "style": "晴空印戳",
+        "art": "航空邮路",
+        "story": "信标引航，轮盘跳格。",
+        "texture": "象牙烤漆 · 珐琅红 · 拉丝铜",
+        "sound": "棘爪与橡胶印",
+        "timing": [
+          158,
+          186,
+          155,
+          174,
+          211,
+          1.45,
+          255
+        ],
+        "sample": "地球，收到请回答！"
+      },
+      {
+        "name": "绿皮夜邮",
+        "colors": [
+          "24544A",
+          "B69152",
+          "A63C28",
+          "64A27E",
+          "D7A152",
+          "162A32",
+          "EDAB34",
+          "FFE794",
+          "E98039",
+          "5E3626"
+        ],
+        "finish": [
+          "paint",
+          "bronze",
+          "enamel",
+          "paint",
+          "brass",
+          "dark",
+          "leather"
+        ],
+        "letters": [
+          "FFCF52",
+          "FE794F",
+          "E4FFC9",
+          "FBA569",
+          "FBDB8B",
+          "FF9063"
+        ],
+        "bg": [
+          "8CA9AE",
+          "DBD896",
+          "374F66"
+        ],
+        "style": "黄铜车票",
+        "art": "月台夜班",
+        "story": "站钟走针，车轮与连杆同步。",
+        "texture": "旧铜 · 织纹帆布 · 橄榄绿",
+        "sound": "木箱与列车轮",
+        "timing": [
+          139,
+          134,
+          205,
+          153,
+          236,
+          1.19,
+          299
+        ],
+        "sample": "末班车，等等我！"
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "name": "苏打深潜",
+    "kind": "泵动泡泡枪",
+    "motto": "把没说出口的话咕噜一声吐出来。",
+    "timing": [
+      108,
+      161,
+      132,
+      185,
+      142,
+      0.72,
+      360
+    ],
+    "sign": "软囊呼吸，气泡托字",
+    "pattern": "咕噜 · 啵 · 噗",
+    "skins": [
+      {
+        "name": "青柠浅滩",
+        "colors": [
+          "92E3D2",
+          "076772",
+          "FFCC35",
+          "0FBEC0",
+          "F0A853",
+          "143C52",
+          "FF8057",
+          "C9FFE3",
+          "FF6242",
+          "1F8177"
+        ],
+        "finish": [
+          "satin",
+          "rubber",
+          "silicone",
+          "enamel",
+          "brass",
+          "dark",
+          "rubber"
+        ],
+        "letters": [
+          "FF9C46",
+          "FFF566",
+          "87FCEC",
+          "FFFCE0",
+          "FFB968",
+          "9EF9A7"
+        ],
+        "bg": [
+          "D8F6ED",
+          "FFFBE0",
+          "86C9D6"
+        ],
+        "style": "泡泡圆体",
+        "art": "盛夏漂浮",
+        "story": "翻边软嘴收缩，青柠吸管冒泡。",
+        "texture": "雾面软胶 · 青柠果肉 · 透亮气囊",
+        "sound": "脆泡与吸管",
+        "timing": [
+          108,
+          161,
+          132,
+          185,
+          142,
+          0.72,
+          360
+        ],
+        "sample": "我想吹泡泡！"
+      },
+      {
+        "name": "水母夜潜",
+        "colors": [
+          "504192",
+          "292459",
+          "E373BF",
+          "6FEDE4",
+          "B3A9ED",
+          "221D54",
+          "A965CD",
+          "8BFFEA",
+          "FF8C75",
+          "292E69"
+        ],
+        "finish": [
+          "satin",
+          "rubber",
+          "gel",
+          "gel",
+          "silver",
+          "dark",
+          "silicone"
+        ],
+        "letters": [
+          "A6FFFF",
+          "FF95DF",
+          "E0CAFF",
+          "8AFAFF",
+          "FFB9D9",
+          "B9B0FF"
+        ],
+        "bg": [
+          "6C72C2",
+          "CADDF6",
+          "7250AA"
+        ],
+        "style": "柔光圆体",
+        "art": "深海荧光",
+        "story": "伞冠脉冲，触须延迟回摆。",
+        "texture": "蓝紫珠光 · 荧光丝 · 透明表皮",
+        "sound": "水滴与低频回声",
+        "timing": [
+          153,
+          211,
+          136,
+          154,
+          191,
+          0.83,
+          424
+        ],
+        "sample": "我先潜个水！"
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "name": "加急小报",
+    "kind": "纸带连发短枪",
+    "motto": "把一串吐槽敲成刚出炉的号外。",
+    "timing": [
+      85,
+      102,
+      94,
+      99,
+      154,
+      0.55,
+      115
+    ],
+    "sign": "三轻一重，纸带走格",
+    "pattern": "哒哒哒 · 嚓",
+    "skins": [
+      {
+        "name": "头版号外",
+        "colors": [
+          "F5E7C9",
+          "20353B",
+          "E94932",
+          "F6AF33",
+          "BBA176",
+          "10242A",
+          "F6BE3D",
+          "FFDF77",
+          "FF5436",
+          "B13829"
+        ],
+        "finish": [
+          "ceramic",
+          "wrinkle",
+          "lacquer",
+          "paint",
+          "brass",
+          "dark",
+          "rubber"
+        ],
+        "letters": [
+          "FF7047",
+          "FFE7AF",
+          "FFC136",
+          "FFF6DD",
+          "FF815E",
+          "F8D580"
+        ],
+        "bg": [
+          "EFE9D7",
+          "FFF9E5",
+          "D8BFA7"
+        ],
+        "style": "铅字方黑",
+        "art": "街头印刷",
+        "story": "叠键敲击，字锤与横车回弹。",
+        "texture": "炭黑皱漆 · 朱红树脂 · 棉纸",
+        "sound": "键帽与纸刀",
+        "timing": [
+          85,
+          102,
+          94,
+          99,
+          154,
+          0.55,
+          115
+        ],
+        "sample": "号外，准时下班！"
+      },
+      {
+        "name": "蓝晒校样",
+        "colors": [
+          "F0EADD",
+          "284F9B",
+          "CD4263",
+          "67B7A1",
+          "C0BEA9",
+          "132841",
+          "F7BC73",
+          "85F1ED",
+          "F88947",
+          "2A5375"
+        ],
+        "finish": [
+          "ceramic",
+          "rubber",
+          "paint",
+          "enamel",
+          "silver",
+          "dark",
+          "canvas"
+        ],
+        "letters": [
+          "7DE8C5",
+          "F6F2DE",
+          "FF7698",
+          "8EE0F0",
+          "FBDCAB",
+          "FFB1B1"
+        ],
+        "bg": [
+          "DEE7EF",
+          "FFF9EC",
+          "A1C0CC"
+        ],
+        "style": "蓝晒宋体",
+        "art": "蓝图晒印",
+        "story": "校样滚筒转动，红色校对臂落下。",
+        "texture": "瓷白钢板 · 靛蓝网格 · 软木",
+        "sound": "毡垫与卷纸",
+        "timing": [
+          99,
+          93,
+          129,
+          86,
+          149,
+          0.47,
+          151
+        ],
+        "sample": "这稿，过了！"
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "name": "月相暗房",
+    "kind": "长焦取景枪",
+    "motto": "把最想留下的那句话对准焦点。",
+    "timing": [
+      228,
+      201,
+      182,
+      216,
+      193,
+      1.04,
+      325
+    ],
+    "sign": "镜筒对焦，逐字显影",
+    "pattern": "沙 · 咔嗒 · 叮",
+    "skins": [
+      {
+        "name": "银盐蓝调",
+        "colors": [
+          "34434F",
+          "182329",
+          "F89145",
+          "C4D8D7",
+          "C5CABF",
+          "141D29",
+          "F6C366",
+          "90EEFF",
+          "F88342",
+          "254863"
+        ],
+        "finish": [
+          "anodized",
+          "leather",
+          "enamel",
+          "silver",
+          "silver",
+          "dark",
+          "leather"
+        ],
+        "letters": [
+          "F3F4DE",
+          "B5E3FC",
+          "FFBC79",
+          "FFF5E0",
+          "A1F4FF",
+          "F4DDB7"
+        ],
+        "bg": [
+          "DEE2E9",
+          "FBFDFF",
+          "A7BBCB"
+        ],
+        "style": "银盐宋体",
+        "art": "月下取景",
+        "story": "三段调焦环套接，光圈瞬间收放。",
+        "texture": "石墨阳极氧化 · 银边冷光 · 荔枝皮",
+        "sound": "两级快门",
+        "timing": [
+          228,
+          201,
+          182,
+          216,
+          193,
+          1.04,
+          325
+        ],
+        "sample": "为晚霞按下快门。"
+      },
+      {
+        "name": "落日负片",
+        "colors": [
+          "744435",
+          "321F29",
+          "E7B16B",
+          "8C2A28",
+          "D3A364",
+          "241927",
+          "E97348",
+          "FFC375",
+          "FF9044",
+          "663945"
+        ],
+        "finish": [
+          "wood",
+          "leather",
+          "brass",
+          "lacquer",
+          "brass",
+          "dark",
+          "suede"
+        ],
+        "letters": [
+          "FFF1D9",
+          "FFC25A",
+          "FF955A",
+          "FFEABD",
+          "FFBD77",
+          "FFE5B1"
+        ],
+        "bg": [
+          "F4E3CC",
+          "FFF4DD",
+          "C08F7D"
+        ],
+        "style": "琥珀宋体",
+        "art": "日落显影",
+        "story": "风琴皮腔呼吸，黄铜拨杆送片。",
+        "texture": "桃花心木 · 酒红皮腔 · 暖琥珀",
+        "sound": "卷片与皮扣",
+        "timing": [
+          261,
+          246,
+          172,
+          211,
+          182,
+          1.32,
+          411
+        ],
+        "sample": "把夕阳寄给你。"
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "name": "繁花散场",
+    "kind": "双口花礼短铳",
+    "motto": "把一句郑重的话，送成一场小型花礼。",
+    "timing": [
+      181,
+      141,
+      212,
+      140,
+      258,
+      1.76,
+      312
+    ],
+    "sign": "双口轮流，花瓣开合",
+    "pattern": "扑啪 · 扑啪 · 沙",
+    "skins": [
+      {
+        "name": "山茶首演",
+        "colors": [
+          "F79398",
+          "8E2949",
+          "FFF0CF",
+          "679478",
+          "EDAD55",
+          "552D3B",
+          "FEC63B",
+          "FFF1A4",
+          "FF8546",
+          "8F4053"
+        ],
+        "finish": [
+          "lacquer",
+          "lacquer",
+          "paper",
+          "satin",
+          "brass",
+          "dark",
+          "silk"
+        ],
+        "letters": [
+          "FFDFA5",
+          "FF879C",
+          "FFEDCA",
+          "FDB15C",
+          "F9AEA9",
+          "FFDF71"
+        ],
+        "bg": [
+          "FCE6DB",
+          "FFF5E3",
+          "D7A3B3"
+        ],
+        "style": "山茶楷体",
+        "art": "山茶舞台",
+        "story": "层叠花萼交替开放，扇骨轻展。",
+        "texture": "髹漆木 · 丝绦 · 象牙折纸",
+        "sound": "纸扑与鼓皮",
+        "timing": [
+          181,
+          141,
+          212,
+          140,
+          258,
+          1.76,
+          312
+        ],
+        "sample": "辛苦啦，散会！"
+      },
+      {
+        "name": "竹影折扇",
+        "colors": [
+          "2C6865",
+          "1B4342",
+          "F1E5B9",
+          "9EB894",
+          "C9A262",
+          "152D33",
+          "DC9745",
+          "B6FFDD",
+          "E4713D",
+          "2B5951"
+        ],
+        "finish": [
+          "bamboo",
+          "lacquer",
+          "paper",
+          "bamboo",
+          "bronze",
+          "dark",
+          "bamboo"
+        ],
+        "letters": [
+          "FBDA86",
+          "F2FFE3",
+          "87E9BE",
+          "FFE5BD",
+          "A2F2D4",
+          "F9D497"
+        ],
+        "bg": [
+          "D9EEE2",
+          "FCFAEB",
+          "A3BAB5"
+        ],
+        "style": "青竹楷体",
+        "art": "竹林墨影",
+        "story": "两支竹笛轮流出字，竹叶随风转动。",
+        "texture": "青竹 · 棉纸 · 金嵌线",
+        "sound": "竹节轻叩与纸扇",
+        "timing": [
+          152,
+          116,
+          179,
+          142,
+          235,
+          1.38,
+          261
+        ],
+        "sample": "风里有回信。"
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "name": "晚风放送",
+    "kind": "大口径声波炮",
+    "motto": "把胸口憋着的那口气，说得响亮一点。",
+    "timing": [
+      192,
+      217,
+      149,
+      161,
+      247,
+      2.18,
+      390
+    ],
+    "sign": "振膜蓄势，声圈推字",
+    "pattern": "咚 · 哒哒 · 嗡",
+    "skins": [
+      {
+        "name": "黄昏电台",
+        "colors": [
+          "F1AB47",
+          "2F4546",
+          "B24531",
+          "FFE8BB",
+          "D99851",
+          "1B2E32",
+          "FCD26F",
+          "FFDE8F",
+          "F77638",
+          "624737"
+        ],
+        "finish": [
+          "paint",
+          "rubber",
+          "lacquer",
+          "paper",
+          "brass",
+          "dark",
+          "wood"
+        ],
+        "letters": [
+          "FFE5AD",
+          "FEB94C",
+          "FF765B",
+          "FEF6C2",
+          "FFD671",
+          "FF906A"
+        ],
+        "bg": [
+          "FFEDC9",
+          "FFF3E5",
+          "E1AF8B"
+        ],
+        "style": "奶油宽黑",
+        "art": "落日广播",
+        "story": "木喇叭推动振膜，表针先行。",
+        "texture": "蜂蜜木圈 · 茄红烤漆 · 编织布",
+        "sound": "纸盆与木腔",
+        "timing": [
+          192,
+          217,
+          149,
+          161,
+          247,
+          2.18,
+          390
+        ],
+        "sample": "今天就播到这里！"
+      },
+      {
+        "name": "午夜试音",
+        "colors": [
+          "59609B",
+          "232042",
+          "F888AB",
+          "52E3BD",
+          "BCB8D5",
+          "161837",
+          "98CDFB",
+          "70FBD2",
+          "FF7760",
+          "393958"
+        ],
+        "finish": [
+          "paint",
+          "rubber",
+          "lacquer",
+          "enamel",
+          "silver",
+          "dark",
+          "mesh"
+        ],
+        "letters": [
+          "96FCDD",
+          "F5ADD4",
+          "C7C5FF",
+          "F7F9DA",
+          "8EF8DB",
+          "FF84AC"
+        ],
+        "bg": [
+          "7661A8",
+          "ACC8F0",
+          "644794"
+        ],
+        "style": "电平宽黑",
+        "art": "午夜频谱",
+        "story": "银色波导分段点亮，电平柱回落。",
+        "texture": "拉丝铝 · 深紫包胶 · 黑色细网",
+        "sound": "磁带键与电子膜",
+        "timing": [
+          172,
+          171,
+          131,
+          202,
+          194,
+          1.91,
+          297
+        ],
+        "sample": "收到请眨眼！"
+      }
+    ]
+  }
+]
