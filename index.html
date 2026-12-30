@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>《字有引力》V9.5</title>
+  <style>
+    :root { color-scheme: light; font-family: "Microsoft YaHei", system-ui, sans-serif; }
+    body { margin: 0; min-height: 100vh; color: #153044; background: linear-gradient(135deg, #d9f3ff, #fff7e8 52%, #ffe3d5); }
+    main { width: min(1080px, calc(100% - 32px)); margin: 0 auto; padding: 48px 0 64px; }
+    h1 { margin: 0 0 10px; font-size: clamp(2rem, 5vw, 4rem); letter-spacing: .04em; }
+    p { font-size: 1.05rem; line-height: 1.7; }
+    .hero { display: grid; grid-template-columns: 1.15fr .85fr; gap: 28px; align-items: center; }
+    .panel { padding: 28px; border: 1px solid rgba(21,48,68,.12); border-radius: 24px; background: rgba(255,255,255,.7); box-shadow: 0 18px 50px rgba(56,93,111,.14); backdrop-filter: blur(8px); }
+    .links { display: grid; gap: 12px; margin-top: 22px; }
+    a.button { display: block; padding: 14px 18px; border-radius: 14px; color: white; background: #e85d4a; text-decoration: none; font-weight: 700; text-align: center; }
+    a.button.secondary { color: #153044; background: #d8eef4; }
+    .shots { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .shots img { width: 100%; display: block; border-radius: 14px; }
+    small { opacity: .72; }
+    @media (max-width: 760px) { .hero { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="panel">
+        <h1>《字有引力》</h1>
+        <p>V9.5 3D 文字枪互动试玩。把想说的话装进文字玩具，扣下扳机，让句子飞出去。</p>
+        <div class="links">
+          <a class="button" href="./字有引力 V9.5/分享/字有引力-直接试玩.html">立即进入直接试玩</a>
+          <a class="button secondary" href="./字有引力 V9.5/互动预览.html">打开互动预览</a>
+          <a class="button secondary" href="./字有引力 V9.5/声音图鉴.html">打开声音图鉴</a>
+          <a class="button secondary" href="./字有引力 V9.5/分享/网页发布包/index.html">打开网页发布包</a>
+        </div>
+        <p><small>建议使用支持 WebGL 2 的现代浏览器。试玩版是单文件页面，GitHub Pages 会直接提供运行环境。</small></p>
+      </div>
+      <div class="panel shots" aria-label="实机演示截图">
+        <img src="./screenshots/01-开场.jpg" alt="开场画面">
+        <img src="./screenshots/02-装填文字.jpg" alt="装填文字画面">
+        <img src="./screenshots/03-文字发射.jpg" alt="文字发射画面">
+        <img src="./screenshots/04-成句展示.jpg" alt="成句展示画面">
+      </div>
+    </section>
+  </main>
+</body>
+</html>
