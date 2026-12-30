@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>微距对照 · 字有引力 V9</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#192a32;--muted:#606b6e;--paper:#f7f4eb;--red:#b33520;--line:#cbcabb;--mono:'Consolas','SFMono-Regular',monospace;color:var(--ink);background:var(--paper);font:15px 'Microsoft YaHei UI','PingFang SC',sans-serif}
+body{margin:0 auto;padding:0 clamp(20px,4vw,68px) 24px;max-width:1536px}
+a,button{color:inherit;font:inherit;text-decoration:none}button{background:none;border:0;cursor:pointer;padding:0}
+button:hover,a:hover{color:var(--red)}:focus-visible{outline:3px solid #0e7887;outline-offset:4px}button svg,a svg{vertical-align:middle}
+header,header>a,h1,nav,.mode,.tools,.info,.steps,.pages{display:flex;align-items:center}
+header{min-height:78px;border-bottom:1px solid var(--ink);justify-content:space-between;gap:12px}
+h1{margin:0;font-size:19px;gap:12px;font-weight:800;white-space:nowrap}
+h1>span{padding-left:16px;margin-left:5px;border-left:1px solid var(--line);font-weight:500;font-size:15px}
+header>a{gap:8px;font-size:14px;font-weight:700}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(240px,22vw,300px);gap:clamp(24px,3.5vw,64px);padding-top:28px}
+aside{align-self:start}aside h2{margin:0;font-size:15px;font-weight:650}
+nav,.tools,.info,.steps{justify-content:space-between}nav{height:37px;margin-bottom:18px;gap:6px}
+.identifier,small,.cap,.index,.pages .n{font-family:var(--mono);font-size:12px;white-space:nowrap;line-height:1.25;letter-spacing:.04em}
+.identifier{color:var(--red);font-weight:800;display:block;margin-bottom:7px;text-transform:uppercase}
+.intro{display:flex;align-items:baseline;gap:16px}
+h2{font-size:clamp(24px,2.6vw,36px);margin:0;letter-spacing:.03em;line-height:1.2}
+#family{font-size:14px;color:var(--muted);white-space:nowrap}
+.mode{flex-shrink:0;border:1px solid var(--line);padding:2px;border-radius:4px;font-size:13px;gap:1px}
+.mode button{padding:8px 14px;border-radius:2px;line-height:1.2}
+.mode [aria-pressed=true]{background:var(--ink);color:white}
+.media{position:relative;user-select:none;width:100%;aspect-ratio:8/5;background:#d7dcd8;overflow:hidden;border-radius:4px;isolation:isolate;--p:50%}
+.media img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}
+#old{clip-path:inset(0 calc(100% - var(--p)) 0 0)}
+.cap{position:absolute;top:16px;display:flex;align-items:center;color:white;gap:8px;padding:8px 11px;background:#16262ce0;font-weight:bold;border-radius:3px}
+.before{left:16px}.after{right:16px}.cap i{font-style:normal;letter-spacing:.05em}
+.cap::before{content:'';width:7px;height:7px;border-radius:50%;background:#d7cfb8}.after:before{background:#ff886c}
+.seam{position:absolute;top:0;bottom:0;width:2px;left:var(--p);transform:translateX(-50%);background:white;pointer-events:none;box-shadow:0 0 6px #10232d6b}
+.seam span{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);color:var(--ink);background:white;box-shadow:0 3px 14px #0d24364d}
+#split{opacity:0;position:absolute;inset:0;width:100%;height:100%;margin:0;cursor:ew-resize;touch-action:pan-y;appearance:none}
+#split::-webkit-slider-thumb{appearance:none;width:1px;height:100%}
+#split::-moz-range-thumb{width:1px;height:100%;border:none}
+.media:has(:focus-visible) .seam span{outline:3px solid #0e7887}
+.tools{padding:14px 0 20px;gap:8px;font-size:13px;color:var(--muted);border-bottom:1px solid var(--line)}
+.tools button{font-weight:600;color:var(--ink)}.tools button:hover{color:var(--red)}
+.tools .steps{gap:14px}.tools button[aria-pressed=true]{color:var(--red)}
+.note{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;padding:20px 0}
+h3{font:700 clamp(19px,1.65vw,26px)/1.4 'Songti SC','SimSun',serif;margin:0}
+p{font-size:14px;color:#4e5e62;line-height:1.85;margin:.5em 0 0}
+.pages{gap:8px}.pages button{width:38px;height:38px;border:1px solid #acb2ac;display:grid;place-items:center;border-radius:50%}
+.pages button:hover{background:white;border-color:var(--red)}
+aside>.info{min-height:37px;margin-bottom:18px}
+.chapters{display:grid;gap:10px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.tile{position:relative;text-align:left;min-width:0;padding-bottom:5px}
+.tile img{width:100%;display:block;aspect-ratio:2.2;object-fit:contain;border-radius:3px;background:#e4e3dc;filter:saturate(.78)}
+.tile .info{gap:3px;margin-top:5px;font-size:13px}.index{color:var(--muted);font-size:11px}
+.tile[aria-current=true]{color:var(--red);font-weight:700}.tile[aria-current=true] .index{color:var(--red)}
+.tile[aria-current=true] img,.tile:hover img{outline:2px solid var(--red);outline-offset:1px;filter:none}
+.tile[aria-current=true]::before{content:'✓';position:absolute;z-index:1;right:4px;top:4px;display:grid;place-items:center;background:var(--red);color:white;border-radius:100%;width:17px;height:17px;font:bold 11px Arial}
+small{color:var(--muted)}
+@media(min-width:901px) and (max-height:870px){body{max-width:1280px}header{min-height:61px}main{padding-top:19px}.chapters{gap:6px}.tile img{aspect-ratio:2.45}.tools{padding:11px 0 14px}.note{padding-top:15px}}
+@media(max-width:900px){main{grid-template-columns:1fr;gap:10px}.chapters{grid-template-columns:1fr 1fr;gap:12px}aside>.info{margin-bottom:8px;border-top:1px solid var(--line);padding-top:8px}header{min-height:64px}}
+@media(max-width:560px){body{padding-inline:15px}h1{gap:7px;font-size:16px}h1 svg{width:24px}h1>span{font-size:13px;padding-left:10px}header>a{font-size:13px}main{padding-top:23px}.intro{gap:9px}#family{font-size:12px}.mode button{padding:7px 11px}.mode{font-size:12px}nav{margin-bottom:9px}.cap{top:8px;gap:5px;padding:5px 7px;font-size:11px}.cap i{display:none}.before{left:8px}.after{right:8px}.seam span{width:34px;height:34px}.tools{font-size:12px;padding:13px 0}.tools .steps{gap:11px}.note{align-items:start;gap:9px;padding:16px 0}.note p{font-size:13px}.pages{gap:5px}.pages button{width:31px;height:31px}.chapters{grid-template-columns:1fr}.pair{gap:16px}.tile img{aspect-ratio:2.05}}
+@media(max-width:365px){#family,.tools>span{display:none}}
+</style>
+<header>
+ <h1><svg aria-hidden="true" width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="#ba4029" stroke-width="1.8"><circle cx="17" cy="17" r="14"/><circle cx="17" cy="17" r="9"/><path d="M27 27l7 7M4 10l10 1 4 7 5-7 7 0M10 29l6-8 9 2" /></svg>字有引力 <span>微距对照</span></h1>
+ <a id="open" href="互动预览.html">进入试玩 <svg width="15" height="15" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 13 13 3M4 3h9v9"/></svg></a>
+</header>
+<main>
+ <section>
+  <small id="slug" class="identifier"></small>
+  <nav aria-label="查看角度">
+   <div class="intro"><h2 id="skin"></h2><span id="family"></span></div>
+   <div class="mode"><button id="front">正面</button><button id="rear">背面</button></div>
+  </nav>
+  <div class="media" id="photo">
+   <img id="fresh"><img id="old">
+   <div class="cap before" id="left">V8.1 <i>原版</i></div><div class="cap after" id="right">V9 <i>典藏</i></div>
+   <div class="seam" aria-hidden="true"><span><svg width="25" height="18" viewBox="0 0 25 18" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 4 3 9l5 5M17 4l5 5-5 5"/></svg></span></div>
+   <input type="range" min="0" max="100" value="50" step=".5" id="split" aria-label="左侧 V8.1 的显示比例">
+  </div>
+  <div class="tools"><span>拖动分界线对照细节</span><div class="steps"><button data-split="100">看原版</button><button data-split="50">对半</button><button data-split="0">看典藏版</button></div></div>
+  <div class="note"><div aria-live="polite"><h3 id="tag"></h3><p id="detail"></p></div><div class="pages">
+   <button id="prev" aria-label="上一款"><svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M16 9H2m6-6L2 9l6 6"/></svg></button>
+   <button id="next" aria-label="下一款"><svg width="17" height="17" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M2 9h14m-6-6 6 6-6 6"/></svg></button>
+  </div></div>
+ </section>
+ <aside>
+  <small class="identifier">TYPE FLOAT &nbsp; / &nbsp; 09</small>
+  <div class="info"><h2>六款枪型</h2><small>12 SKINS</small></div>
+  <div id="list" class="chapters"></div>
+ </aside>
+</main>
+<script>
+const entries=/*SKINS*/[]
+const stories=[
+ ['查看驾驶舱左上方。黄铜棘爪伸向齿槽，红漆嵌在爪背。转轮外沿的 24 枚轮齿各有一小块磨亮的齿面。','飞越云层','螺旋桨根部套上铜轴套，桨叶与机头之间留出一圈窄缝。'],
+ ['跟着横杆看三组偏心销。每枚销钉都有浅油槽、轴肩和一道亮边，轮缘与连杆之间留有空隙。','列车过桥','车厢上的暖窗嵌进窄框里。沿着窗沿看，可以分辨车身、玻璃和窗台的前后关系。'],
+ ['沿着内圈看一周。透明泡膜的根部藏进弧形夹槽，青绿色的密封圈与黄色软胶之间多了一道细缝。','小鱼摆尾','三尾小鱼的尾鳍从根部向外变薄。留意鱼身和鳍尖接到的光有什么不同。'],
+ ['沿着发光的伞骨看向伞沿。软膜的厚度逐渐变薄，末端微卷，紫色暗部透出青蓝的边光。','水母升空','伞盖下的光点嵌进浅色灯座，暗边把灯芯与半透明的伞盖分开。'],
+ ['从出纸口下方看，11 个圆角孔贯穿纸带，孔间保留窄纸桥。上方纸刀与滚轮之间也有了活动的余量。','检阅头版','沿着放大镜的黄铜压圈寻找两处小缺口，镜片边缘嵌进深色底座。'],
+ ['蓝色尺身上开出深浅不同的刻槽。红色细线位于透明片下方，滑座沿两侧金属压边移动。','三角尺滑轨','红色三角尺的内壁向外倾斜，透过内孔能看见蓝图上的定位圆。'],
+ ['从银色压圈向内看，先经过一圈带槽的压边，再到镀膜下方的九片光圈叶。每片叶子的前缘有一道窄亮线。','月食','月面上散落着大小不一的环形山。遮光盘的外圈收成一圈薄薄的哑黑斜面。'],
+ ['红皮腔的十道折痕分出亮脊、暗谷和包角。两层铜撑在圆轴处交叉，垫片把它们隔开。','落日换片','远近山形采用不同方向的木纹。上下两条铜轨给右侧暗片留出滑动的缝隙。'],
+ ['顺着金线看花瓣的转折。厚实的瓣根渐渐过渡到薄边，花心的金色花粉落在细小的花丝上。','蝶舞山茶','蝶翼上的细金线绕出小格，釉色填在格内，翼根留出转动的空间。'],
+ ['看竹管侧面的小孔。孔沿露出浅色截面，管壁里侧转暗，纵向竹丝在孔边收住。','纸鹤展翅','纸鹤两翼折出高低不同的棱线，翼尖留出纤细的双层纸边。'],
+ ['木圈之内，网罩的经纬线交替起伏，压在内外两道铜圈下。纸盆和折圈往后退了一层。','长波调频','红指针、刻度和弧形表盖在不同深度。沿表盖的反光可以看到边缘的卷口。'],
+ ['立体铝筋围住深色灯槽，磨砂灯片嵌在槽里。每排色块之间都有一道金属隔片。','双轮走带','每个带盘开出五个带倒角的通孔。透过孔沿可以看到后面的带层。']
+]
+const $=id=>document.getElementById(id),params=new URLSearchParams(location.search)
+let which=2*Math.min(5,Math.max(0,parseInt(params.get('model'))||0))+Number(params.get('skin')==='1')
+let side=Number(params.get('back')==='1')
+const tiles=entries.map((e,i)=>{
+ if(i%2===0){let pair=document.createElement('div');pair.className='pair';pair.setAttribute('role','group');pair.setAttribute('aria-label',e.model);$('list').append(pair)}
+ const b=document.createElement('button');b.className='tile';b.title=e.model+' · '+e.name
+ b.innerHTML='<img alt="" src="源码/data/thumb'+(i>>1)+(i%2)+'.webp"><span class="info"><span>'+e.name+'</span><span class="index">'+e.code+'</span></span>'
+ b.onclick=()=>{show(i);if(innerWidth<=900)window.scrollTo(0,0)}
+ $('list').lastChild.append(b)
+ return b
+})
+function split(v){
+ $('split').value=v
+ $('split').setAttribute('aria-valuetext','原版 '+v+'%，典藏版 '+(100-v)+'%')
+ $('photo').style.setProperty('--p',v+'%')
+ $('left').style.visibility=v<18?'hidden':'visible'
+ $('right').style.visibility=v>82?'hidden':'visible'
+ for(const b of document.querySelectorAll('[data-split]'))b.setAttribute('aria-pressed',Number(b.dataset.split)===v)
+}
+function show(i){
+ which=(i+12)%12
+ const e=entries[which],story=stories[which]
+ const root='展示/微距/'+e.code+'-'+side+'-'
+ $('fresh').src=root+'9.webp';$('old').src=root+'81.webp'
+ const name=e.name+(side?' · '+story[1]:' · '+e.tag)
+ $('fresh').alt='V9 '+name;$('old').alt='V8.1 '+name
+ $('slug').textContent=e.code+'   /   2.625 ×'
+ $('skin').textContent=e.name;$('family').textContent=e.model
+ $('front').setAttribute('aria-pressed',!side);$('rear').setAttribute('aria-pressed',!!side)
+ $('tag').textContent=side?story[1]:e.tag;$('detail').textContent=story[side?2:0]
+ $('open').href='互动预览.html?model='+(which>>1)+'&skin='+(which%2)+'&back='+side
+ tiles.forEach((b,k)=>b.setAttribute('aria-current',k===which))
+}
+$('split').oninput=e=>split(+e.target.value)
+for(const b of document.querySelectorAll('[data-split]'))b.onclick=()=>split(+b.dataset.split)
+$('prev').onclick=()=>show(which-1);$('next').onclick=()=>show(which+1)
+$('front').onclick=()=>{side=0;show(which)};$('rear').onclick=()=>{side=1;show(which)}
+window.addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey||e.target===$('split'))return
+ if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(which+(e.key==='ArrowLeft'?-1:1))}
+})
+show(which);split(50)
+</script>
+</html>

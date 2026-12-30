@@ -1,0 +1,769 @@
+{
+ "method": "Mono 44.1 kHz, estimated K-weighted gated loudness and 4x cubic interpolation peak, dB",
+ "spread": {
+  "1": 0.77,
+  "7": 0.89,
+  "100": 0.53,
+  "load": 0.6,
+  "story": 0.32,
+  "empty": 0.5
+ },
+ "rows": [
+  {
+   "1": {
+    "level": -29.03,
+    "samplePeak": -10.18,
+    "interpolatedPeak": -10.18,
+    "rms": -30.82,
+    "difference": -20.01,
+    "minDC": -115.41,
+    "hot": 0,
+    "seconds": 1.89
+   },
+   "7": {
+    "level": -26.95,
+    "samplePeak": -9.58,
+    "interpolatedPeak": -9.58,
+    "rms": -28.08,
+    "difference": -19.5,
+    "minDC": -113.87,
+    "hot": 0,
+    "seconds": 2.95
+   },
+   "100": {
+    "level": -27.38,
+    "samplePeak": -10.32,
+    "interpolatedPeak": -10.32,
+    "rms": -27.3,
+    "difference": -18.34,
+    "minDC": -109.96,
+    "hot": 0,
+    "seconds": 12.62
+   },
+   "name": "01A-星邮航线-晴空首航",
+   "load": {
+    "level": -29.11,
+    "samplePeak": -7.6,
+    "interpolatedPeak": -7.6,
+    "rms": -30.57,
+    "difference": -20.7,
+    "minDC": -113.03,
+    "hot": 0,
+    "seconds": 1.77
+   },
+   "story": {
+    "level": -28.27,
+    "samplePeak": -8.61,
+    "interpolatedPeak": -8.61,
+    "rms": -29.03,
+    "difference": -19.63,
+    "minDC": -119.88,
+    "hot": 0,
+    "seconds": 1.07
+   },
+   "empty": {
+    "level": -34.63,
+    "samplePeak": -15.69,
+    "interpolatedPeak": -15.68,
+    "rms": -36.77,
+    "difference": -16.54,
+    "minDC": -136.73,
+    "hot": 0,
+    "seconds": 1.07
+   }
+  },
+  {
+   "1": {
+    "level": -29.33,
+    "samplePeak": -11.42,
+    "interpolatedPeak": -11.42,
+    "rms": -30.44,
+    "difference": -21.54,
+    "minDC": -117.32,
+    "hot": 0,
+    "seconds": 1.89
+   },
+   "7": {
+    "level": -26.99,
+    "samplePeak": -10.57,
+    "interpolatedPeak": -10.57,
+    "rms": -27.57,
+    "difference": -22.3,
+    "minDC": -107.6,
+    "hot": 0,
+    "seconds": 2.95
+   },
+   "100": {
+    "level": -27.25,
+    "samplePeak": -10.96,
+    "interpolatedPeak": -10.96,
+    "rms": -26.59,
+    "difference": -22.6,
+    "minDC": -113.71,
+    "hot": 0,
+    "seconds": 12.68
+   },
+   "name": "01B-星邮航线-绿皮夜邮",
+   "load": {
+    "level": -29.26,
+    "samplePeak": -10.89,
+    "interpolatedPeak": -10.89,
+    "rms": -30.19,
+    "difference": -23.18,
+    "minDC": -100.24,
+    "hot": 0,
+    "seconds": 1.77
+   },
+   "story": {
+    "level": -28.18,
+    "samplePeak": -11.77,
+    "interpolatedPeak": -11.77,
+    "rms": -28.13,
+    "difference": -24.56,
+    "minDC": -102.07,
+    "hot": 0,
+    "seconds": 1.07
+   },
+   "empty": {
+    "level": -34.54,
+    "samplePeak": -16.02,
+    "interpolatedPeak": -16.02,
+    "rms": -35.67,
+    "difference": -24.16,
+    "minDC": -119.81,
+    "hot": 0,
+    "seconds": 1.07
+   }
+  },
+  {
+   "1": {
+    "level": -28.85,
+    "samplePeak": -12.11,
+    "interpolatedPeak": -12.1,
+    "rms": -31.15,
+    "difference": -17.1,
+    "minDC": -127.19,
+    "hot": 0,
+    "seconds": 1.89
+   },
+   "7": {
+    "level": -26.53,
+    "samplePeak": -11.17,
+    "interpolatedPeak": -11.17,
+    "rms": -28.55,
+    "difference": -16.47,
+    "minDC": -122.25,
+    "hot": 0,
+    "seconds": 2.8
+   },
+   "100": {
+    "level": -27.46,
+    "samplePeak": -12.62,
+    "interpolatedPeak": -12.62,
+    "rms": -28.11,
+    "difference": -15.48,
+    "minDC": -128.83,
+    "hot": 0,
+    "seconds": 12.66
+   },
+   "name": "02A-苏打深潜-青柠浅滩",
+   "load": {
+    "level": -28.99,
+    "samplePeak": -13.82,
+    "interpolatedPeak": -13.81,
+    "rms": -31.01,
+    "difference": -20.2,
+    "minDC": -121.24,
+    "hot": 0,
+    "seconds": 1.77
+   },
+   "story": {
+    "level": -28.16,
+    "samplePeak": -14.26,
+    "interpolatedPeak": -14.25,
+    "rms": -28.96,
+    "difference": -19.41,
+    "minDC": -114.62,
+    "hot": 0,
+    "seconds": 1.07
+   },
+   "empty": {
+    "level": -34.4,
+    "samplePeak": -16.24,
+    "interpolatedPeak": -16.24,
+    "rms": -37.74,
+    "difference": -20.39,
+    "minDC": -128.19,
+    "hot": 0,
+    "seconds": 1.07
+   }
+  },
+  {
+   "1": {
+    "level": -28.97,
+    "samplePeak": -12.81,
+    "interpolatedPeak": -12.8,
+    "rms": -30.22,
+    "difference": -22.66,
+    "minDC": -116.11,
+    "hot": 0,
+    "seconds": 1.89
+   },
+   "7": {
+    "level": -27.01,
+    "samplePeak": -12.81,
+    "interpolatedPeak": -12.8,
+    "rms": -27.78,
+    "difference": -22.55,
+    "minDC": -140.72,
+    "hot": 0,
+    "seconds": 2.93
+   },
+   "100": {
+    "level": -27.31,
+    "samplePeak": -11.27,
+    "interpolatedPeak": -11.27,
+    "rms": -26.91,
+    "difference": -22.96,
+    "minDC": -119.75,
+    "hot": 0,
+    "seconds": 12.7
+   },
+   "name": "02B-苏打深潜-水母夜潜",
+   "load": {
+    "level": -29.4,
+    "samplePeak": -12.55,
+    "interpolatedPeak": -12.55,
+    "rms": -30.42,
+    "difference": -25.13,
+    "minDC": -118.48,
+    "hot": 0,
+    "seconds": 1.77
+   },
+   "story": {
+    "level": -28.35,
+    "samplePeak": -13.94,
+    "interpolatedPeak": -13.94,
+    "rms": -28.64,
+    "difference": -24.3,
+    "minDC": -113.87,
+    "hot": 0,
+    "seconds": 1.07
+   },
+   "empty": {
+    "level": -34.47,
+    "samplePeak": -18.02,
+    "interpolatedPeak": -18.02,
+    "rms": -35.83,
+    "difference": -26.62,
+    "minDC": -139.64,
+    "hot": 0,
+    "seconds": 1.07
+   }
+  },
+  {
+   "1": {
+    "level": -29.12,
+    "samplePeak": -10.54,
+    "interpolatedPeak": -10.54,
+    "rms": -31.2,
+    "difference": -18.04,
+    "minDC": -107.83,
+    "hot": 0,
+    "seconds": 1.89
+   },
+   "7": {
+    "level": -27.42,
+    "samplePeak": -9.59,
+    "interpolatedPeak": -9.59,
+    "rms": -28.8,
+    "difference": -18.53,
+    "minDC": -115.92,
+    "hot": 0,
+    "seconds": 2.53
+   },
+   "100": {
+    "level": -27.13,
+    "samplePeak": -10.28,
+    "interpolatedPeak": -10.28,
+    "rms": -27.07,
+    "difference": -18.7,
+    "minDC": -123.96,
+    "hot": 0,
+    "seconds": 12.28
+   },
+   "name": "03A-加急小报-头版号外",
+   "load": {
+    "level": -29.28,
+    "samplePeak": -9.63,
+    "interpolatedPeak": -9.61,
+    "rms": -30.1,
+    "difference": -20.68,
+    "minDC": -105.65,
+    "hot": 0,
+    "seconds": 1.77
+   },
+   "story": {
+    "level": -28.24,
+    "samplePeak": -9.76,
+    "interpolatedPeak": -9.76,
+    "rms": -28.01,
+    "difference": -22.41,
+    "minDC": -111.29,
+    "hot": 0,
+    "seconds": 1.07
+   },
+   "empty": {
+    "level": -34.58,
+    "samplePeak": -14.91,
+    "interpolatedPeak": -14.89,
+    "rms": -36.8,
+    "difference": -16.5,
+    "minDC": -134.62,
+    "hot": 0,
+    "seconds": 1.07
+   }
+  },
+  {
+   "1": {
+    "level": -29.46,
+    "samplePeak": -11.2,
+    "interpolatedPeak": -11.2,
+    "rms": -31.04,
+    "difference": -18.41,
+    "minDC": -111.22,
+    "hot": 0,
+    "seconds": 1.89
+   },
+   "7": {
+    "level": -27.38,
+    "samplePeak": -11.2,
+    "interpolatedPeak": -11.2,
+    "rms": -28.7,
+    "difference": -17.7,
+    "minDC": -114.21,
+    "hot": 0,
+    "seconds": 2.57
+   },
+   "100": {
+    "level": -26.93,
+    "samplePeak": -9.51,
+    "interpolatedPeak": -9.51,
+    "rms": -27.09,
+    "difference": -17.25,
+    "minDC": -120.65,
+    "hot": 0,
+    "seconds": 12.66
+   },
+   "name": "03B-加急小报-蓝晒校样",
+   "load": {
+    "level": -29.28,
+    "samplePeak": -7.38,
+    "interpolatedPeak": -7.38,
+    "rms": -31.35,
+    "difference": -19.25,
+    "minDC": -111.79,
+    "hot": 0,
+    "seconds": 1.77
+   },
+   "story": {
+    "level": -28.36,
+    "samplePeak": -7.49,
+    "interpolatedPeak": -7.49,
+    "rms": -29.26,
+    "difference": -18.55,
+    "minDC": -113.71,
+    "hot": 0,
+    "seconds": 1.07
+   },
+   "empty": {
+    "level": -34.26,
+    "samplePeak": -16.63,
+    "interpolatedPeak": -16.63,
+    "rms": -36.15,
+    "difference": -23.18,
+    "minDC": -123.5,
+    "hot": 0,
+    "seconds": 1.07
+   }
+  },
+  {
+   "1": {
+    "level": -28.85,
+    "samplePeak": -10.07,
+    "interpolatedPeak": -10.06,
+    "rms": -30.39,
+    "difference": -20.68,
+    "minDC": -101.27,
+    "hot": 0,
+    "seconds": 1.89
+   },
+   "7": {
+    "level": -26.91,
+    "samplePeak": -10.07,
+    "interpolatedPeak": -10.06,
+    "rms": -27.85,
+    "difference": -20.65,
+    "minDC": -102.29,
+    "hot": 0,
+    "seconds": 3.06
+   },
+   "100": {
+    "level": -27.38,
+    "samplePeak": -10.5,
+    "interpolatedPeak": -10.5,
+    "rms": -27.06,
+    "difference": -20.27,
+    "minDC": -111.49,
+    "hot": 0,
+    "seconds": 12.63
+   },
+   "name": "04A-月相暗房-银盐蓝调",
+   "load": {
+    "level": -29.53,
+    "samplePeak": -7.76,
+    "interpolatedPeak": -7.76,
+    "rms": -29.36,
+    "difference": -22.24,
+    "minDC": -97.73,
+    "hot": 0,
+    "seconds": 1.77
+   },
+   "story": {
+    "level": -28.21,
+    "samplePeak": -11.36,
+    "interpolatedPeak": -11.36,
+    "rms": -27.96,
+    "difference": -23.27,
+    "minDC": -145.72,
+    "hot": 0,
+    "seconds": 1.07
+   },
+   "empty": {
+    "level": -34.62,
+    "samplePeak": -14.74,
+    "interpolatedPeak": -14.71,
+    "rms": -36.34,
+    "difference": -17.77,
+    "minDC": -124.61,
+    "hot": 0,
+    "seconds": 1.07
+   }
+  },
+  {
+   "1": {
+    "level": -28.69,
+    "samplePeak": -11.23,
+    "interpolatedPeak": -11.23,
+    "rms": -29.98,
+    "difference": -23.42,
+    "minDC": -122.68,
+    "hot": 0,
+    "seconds": 1.89
+   },
+   "7": {
+    "level": -27.13,
+    "samplePeak": -10.92,
+    "interpolatedPeak": -10.92,
+    "rms": -27.55,
+    "difference": -23.53,
+    "minDC": -114.97,
+    "hot": 0,
+    "seconds": 3.12
+   },
+   "100": {
+    "level": -27.46,
+    "samplePeak": -11.15,
+    "interpolatedPeak": -11.15,
+    "rms": -26.67,
+    "difference": -24.03,
+    "minDC": -126.54,
+    "hot": 0,
+    "seconds": 12.64
+   },
+   "name": "04B-月相暗房-落日负片",
+   "load": {
+    "level": -29.36,
+    "samplePeak": -10.85,
+    "interpolatedPeak": -10.85,
+    "rms": -30.14,
+    "difference": -24.74,
+    "minDC": -117.65,
+    "hot": 0,
+    "seconds": 1.77
+   },
+   "story": {
+    "level": -28.24,
+    "samplePeak": -10.14,
+    "interpolatedPeak": -10.14,
+    "rms": -27.64,
+    "difference": -25.72,
+    "minDC": -100.73,
+    "hot": 0,
+    "seconds": 1.07
+   },
+   "empty": {
+    "level": -34.48,
+    "samplePeak": -16.03,
+    "interpolatedPeak": -16.03,
+    "rms": -36.22,
+    "difference": -23.14,
+    "minDC": -118.12,
+    "hot": 0,
+    "seconds": 1.07
+   }
+  },
+  {
+   "1": {
+    "level": -29.23,
+    "samplePeak": -11.83,
+    "interpolatedPeak": -11.82,
+    "rms": -30.7,
+    "difference": -18.92,
+    "minDC": -116.75,
+    "hot": 0,
+    "seconds": 1.89
+   },
+   "7": {
+    "level": -27.22,
+    "samplePeak": -11.23,
+    "interpolatedPeak": -11.23,
+    "rms": -28.13,
+    "difference": -18.97,
+    "minDC": -112.94,
+    "hot": 0,
+    "seconds": 2.99
+   },
+   "100": {
+    "level": -27.16,
+    "samplePeak": -10.98,
+    "interpolatedPeak": -10.97,
+    "rms": -26.93,
+    "difference": -19.24,
+    "minDC": -125.53,
+    "hot": 0,
+    "seconds": 12.66
+   },
+   "name": "05A-繁花散场-山茶首演",
+   "load": {
+    "level": -29.54,
+    "samplePeak": -9.68,
+    "interpolatedPeak": -9.68,
+    "rms": -30.83,
+    "difference": -18.76,
+    "minDC": -100.87,
+    "hot": 0,
+    "seconds": 1.77
+   },
+   "story": {
+    "level": -28.33,
+    "samplePeak": -11.03,
+    "interpolatedPeak": -11.03,
+    "rms": -28.9,
+    "difference": -18.42,
+    "minDC": -103.96,
+    "hot": 0,
+    "seconds": 1.07
+   },
+   "empty": {
+    "level": -34.65,
+    "samplePeak": -17.09,
+    "interpolatedPeak": -17.08,
+    "rms": -37.43,
+    "difference": -14.84,
+    "minDC": -123.42,
+    "hot": 0,
+    "seconds": 1.07
+   }
+  },
+  {
+   "1": {
+    "level": -29.22,
+    "samplePeak": -12.35,
+    "interpolatedPeak": -12.35,
+    "rms": -31.02,
+    "difference": -20.13,
+    "minDC": -119.23,
+    "hot": 0,
+    "seconds": 1.89
+   },
+   "7": {
+    "level": -27.09,
+    "samplePeak": -12.35,
+    "interpolatedPeak": -12.35,
+    "rms": -28.02,
+    "difference": -20.86,
+    "minDC": -120.83,
+    "hot": 0,
+    "seconds": 2.85
+   },
+   "100": {
+    "level": -27.16,
+    "samplePeak": -11.63,
+    "interpolatedPeak": -11.63,
+    "rms": -26.76,
+    "difference": -21.12,
+    "minDC": -135.72,
+    "hot": 0,
+    "seconds": 12.53
+   },
+   "name": "05B-繁花散场-竹影折扇",
+   "load": {
+    "level": -29.16,
+    "samplePeak": -9.95,
+    "interpolatedPeak": -9.95,
+    "rms": -30.56,
+    "difference": -20.18,
+    "minDC": -122.41,
+    "hot": 0,
+    "seconds": 1.77
+   },
+   "story": {
+    "level": -28.04,
+    "samplePeak": -11.71,
+    "interpolatedPeak": -11.69,
+    "rms": -28.71,
+    "difference": -19.72,
+    "minDC": -108.52,
+    "hot": 0,
+    "seconds": 1.07
+   },
+   "empty": {
+    "level": -34.45,
+    "samplePeak": -17.23,
+    "interpolatedPeak": -17.22,
+    "rms": -36.14,
+    "difference": -19.66,
+    "minDC": -142.79,
+    "hot": 0,
+    "seconds": 1.07
+   }
+  },
+  {
+   "1": {
+    "level": -28.82,
+    "samplePeak": -12.71,
+    "interpolatedPeak": -12.71,
+    "rms": -30.19,
+    "difference": -24.38,
+    "minDC": -113.8,
+    "hot": 0,
+    "seconds": 1.89
+   },
+   "7": {
+    "level": -27.14,
+    "samplePeak": -12.88,
+    "interpolatedPeak": -12.88,
+    "rms": -27.61,
+    "difference": -23.67,
+    "minDC": -121.9,
+    "hot": 0,
+    "seconds": 3.03
+   },
+   "100": {
+    "level": -27.36,
+    "samplePeak": -11.33,
+    "interpolatedPeak": -11.33,
+    "rms": -26.79,
+    "difference": -23.12,
+    "minDC": -124.67,
+    "hot": 0,
+    "seconds": 12.66
+   },
+   "name": "06A-晚风放送-黄昏电台",
+   "load": {
+    "level": -29.59,
+    "samplePeak": -11.97,
+    "interpolatedPeak": -11.97,
+    "rms": -30.57,
+    "difference": -25.72,
+    "minDC": -109.77,
+    "hot": 0,
+    "seconds": 1.77
+   },
+   "story": {
+    "level": -28.13,
+    "samplePeak": -12.75,
+    "interpolatedPeak": -12.75,
+    "rms": -28.57,
+    "difference": -25.75,
+    "minDC": -125.84,
+    "hot": 0,
+    "seconds": 1.07
+   },
+   "empty": {
+    "level": -34.51,
+    "samplePeak": -16.66,
+    "interpolatedPeak": -16.65,
+    "rms": -35.37,
+    "difference": -30.51,
+    "minDC": -122.19,
+    "hot": 0,
+    "seconds": 1.07
+   }
+  },
+  {
+   "1": {
+    "level": -29.09,
+    "samplePeak": -12.68,
+    "interpolatedPeak": -12.68,
+    "rms": -30.09,
+    "difference": -23.32,
+    "minDC": -111.69,
+    "hot": 0,
+    "seconds": 1.89
+   },
+   "7": {
+    "level": -27.06,
+    "samplePeak": -12.59,
+    "interpolatedPeak": -12.59,
+    "rms": -27.49,
+    "difference": -22.73,
+    "minDC": -112.46,
+    "hot": 0,
+    "seconds": 2.89
+   },
+   "100": {
+    "level": -27.35,
+    "samplePeak": -12.32,
+    "interpolatedPeak": -12.32,
+    "rms": -26.72,
+    "difference": -21.65,
+    "minDC": -118.54,
+    "hot": 0,
+    "seconds": 12.8
+   },
+   "name": "06B-晚风放送-午夜试音",
+   "load": {
+    "level": -29.06,
+    "samplePeak": -10.86,
+    "interpolatedPeak": -10.86,
+    "rms": -29.8,
+    "difference": -24.3,
+    "minDC": -114.4,
+    "hot": 0,
+    "seconds": 1.77
+   },
+   "story": {
+    "level": -28.13,
+    "samplePeak": -11.73,
+    "interpolatedPeak": -11.73,
+    "rms": -28.07,
+    "difference": -23.94,
+    "minDC": -104.33,
+    "hot": 0,
+    "seconds": 1.07
+   },
+   "empty": {
+    "level": -34.76,
+    "samplePeak": -14.05,
+    "interpolatedPeak": -14.03,
+    "rms": -34.95,
+    "difference": -20.88,
+    "minDC": -118.33,
+    "hot": 0,
+    "seconds": 1.07
+   }
+  }
+ ]
+}

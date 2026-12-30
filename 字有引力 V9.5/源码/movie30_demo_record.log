@@ -1,0 +1,27 @@
+record 0 empty 2500
+record 120 shoot 5167
+TRACE 218 empty 1 1 0 0
+record 240 empty 9668
+TRACE 250 empty 1 1 0 0
+TRACE 292 load 1 1 1 7
+TRACE 300 load 1 1 1 7
+TRACE 305 load 1 1 1 7
+record 360 shoot 12268
+TRACE 365 shoot 1 1 1 2
+TRACE 390 settle 1 1 0 0
+record 480 empty 14634
+TRACE 500 empty 1 1 0 0
+TRACE 554 empty 1 1 0 0
+TRACE 575 empty 1 1 0 0
+TRACE 580 empty 1 1 0 0
+record 600 empty 16834
+TRACE 675 empty 1 1 0 0
+record 720 empty 20834
+record 840 shoot 23468
+OUTS 今天的烦恼。就让它飞走吧！再来一句。 [
+  114, 120, 124, 130, 136,
+  142, 339, 345, 349, 354,
+  360, 366, 370, 836, 842,
+  846, 851, 856
+]
+{"frames":900,"seconds":30,"launches":18,"sound":{"peak":-6.11,"rms":-33.58,"limit":0,"first":[7.46,0.41,8.66,10.86,9.82,0,11.61,0,0.14,0.07,9.41,0.73,0,8.78,0.16,0,1.04,0.2],"edge":0.449,"channels":2}}

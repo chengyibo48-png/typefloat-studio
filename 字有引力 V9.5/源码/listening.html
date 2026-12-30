@@ -1,0 +1,212 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>声音图鉴 · 字有引力 V9.5</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f4ea;color:#183338;font:15px/1.55 "Microsoft YaHei UI","PingFang SC",sans-serif;--hot:#c64b29;--ink:#17383d}main{max-width:1130px;width:93%;margin:auto;padding:clamp(16px,4vh,52px) 0}button,a,input{font:inherit;cursor:pointer;color:inherit}button{background:transparent;border:0;padding:0}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #10867e;outline-offset:4px}a{text-decoration:none}a:hover{text-decoration:underline}header,footer,.row,.top,.actions{display:flex;align-items:center;justify-content:space-between;gap:10px}header{border-bottom:2px solid var(--ink);padding-bottom:17px;margin-bottom:26px}h1,h2,p{margin:0}h1{font-size:clamp(21px,2.6vw,31px);letter-spacing:.02em}header div{display:flex;align-items:center;gap:16px}header svg{width:44px;fill:var(--hot)}small,.no,time,.tag{font:600 12px/1.45 Consolas,monospace;letter-spacing:.09em}header small,.no,.tag{color:var(--hot)}header a{font-weight:650}section{display:grid;grid-template-columns:minmax(0,1.27fr) minmax(0,1fr);gap:5%}.art{background:linear-gradient(130deg,#e5dfd0,#faf9ef);aspect-ratio:2/1;position:relative;border-radius:19px;overflow:hidden}.art img{width:100%;height:100%;position:absolute;object-fit:contain}.tag{position:absolute;bottom:13px;left:16px;padding:4px 10px;border-radius:20px;background:ivory}.top{margin:18px 0 12px}h2{font-size:27px}.top p,footer{font-size:13px;color:#4c6263}.actions{gap:15px}.play{width:52px;height:52px;border-radius:50%;background:var(--hot);color:white;display:grid;place-items:center;flex-shrink:0}.play:hover{background:#ab3514}.play svg{fill:currentColor;width:22px}.player{padding:15px 0 0;border-top:1px solid #b5c0b8}.words{display:flex;align-items:center;gap:7px;font-size:24px;font-weight:700}.words span{transition:color .16s,transform .16s;color:#839190}.words .read{color:var(--ink)}.words .now{color:var(--hot);transform:translateY(-4px)}.waves{position:relative;flex:1;height:60px}.waves svg,.waves input{width:100%;height:100%;position:absolute;inset:0;margin:0}.waves input{opacity:0}.waves:focus-within{outline:2px solid #10867e;outline-offset:3px}.row{margin-top:14px}.switch{display:flex;border-radius:22px;background:#e8e6db;padding:3px}.switch button{font-size:13px;border-radius:19px;padding:6px 13px}.switch [aria-pressed=true]{background:var(--ink);color:white}.loop{font-size:13px;display:flex;align-items:center;gap:6px}.loop input{accent-color:var(--hot);width:17px;height:17px}.rack{display:flex;flex-direction:column;justify-content:space-between;gap:14px}.rack h3{display:flex;align-items:center;margin:0 0 7px;font-size:14px;gap:10px}.rack h3:after{content:"";height:1px;background:#ced0c4;flex:1}.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px}.choice{min-height:48px;display:flex;gap:9px;align-items:center;padding:6px 9px;border-radius:10px;text-align:left;border:1px solid #d4d4c9;background:#fffdf6;font-weight:600}.choice:hover{border-color:var(--ink)}.choice[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}.choice img{width:54px;height:37px;object-fit:contain}.choice b{font:600 12px Consolas,monospace;opacity:.65;margin-left:auto}footer{margin-top:25px;border-top:1px solid #b5c0b8;padding-top:15px}footer a{color:var(--hot);font-weight:650}time{letter-spacing:0;color:#647373;white-space:nowrap}.top a{font-size:14px;font-weight:650;white-space:nowrap;color:#a64024}
+@media(max-width:900px){section{gap:3%;grid-template-columns:1.1fr 1fr}.choice{padding:5px;gap:4px;font-size:14px}.choice img{width:43px}.top{align-items:flex-start}.words{font-size:20px}.actions{gap:8px}header small{display:none}}@media(max-width:730px){main{width:min(92%,520px)}section{display:block}.rack{margin-top:22px}.choice{padding:5px 9px;gap:9px}.choice img{width:48px}.art{aspect-ratio:2.4/1}header{margin-bottom:15px;padding-bottom:10px}header svg{width:34px}header div{gap:9px}header a,.top a{font-size:13px}.top{margin:10px 0}h2{font-size:22px}.player{padding-top:8px}.play{width:44px;height:44px}.words{font-size:19px;gap:4px}footer{flex-wrap:wrap}.row{margin-top:8px}}@media(max-width:374px){.choice img{width:33px}.choice{gap:5px;font-size:13px}.switch button{padding:6px 8px}.top a{display:none}}
+@media(prefers-reduced-motion:reduce){.words span{transition:none}.words .now{transform:none}}
+.comp{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}
+.versions{display:flex;gap:4px;padding:4px;border:1px solid #c9d0c7;background:#eeede3;border-radius:14px}
+.versions button{display:flex;align-items:center;justify-content:center;gap:8px;padding:6px 13px;border-radius:10px;font-size:14px;font-weight:650;min-height:38px}
+.versions b{display:grid;place-items:center;width:22px;height:22px;background:#d5dcd2;border-radius:6px;font:700 15px Consolas,monospace}
+.versions [aria-pressed=true]{background:var(--ink);color:#fffdf6}
+.versions [aria-pressed=true] b{color:#fff;background:var(--hot)}
+.versions [aria-pressed=false]:hover{background:#dce4da}
+.versions span{font:600 13px Consolas,monospace;opacity:.86}
+.versions button:focus-visible{outline-offset:1px}
+.row .switch button{min-height:36px}
+.loop{min-height:34px;cursor:pointer;white-space:nowrap}
+.loop input{margin:0}
+#save{font-size:13px;white-space:nowrap;color:var(--hot);font-weight:650}
+#time{font-variant-numeric:tabular-nums}
+@media(max-width:1000px){.versions button{padding:6px 8px;gap:5px}}
+@media(max-width:805px){.versions button{padding:5px 7px}.versions b{width:18px;height:20px}.versions{gap:2px}.versions button,.versions span{font-size:12px}}
+@media(max-width:730px){.versions button{min-height:40px}.comp{margin:5px 0 8px;gap:6px}.choice:active{background:#dde9dc}.top a{display:block}.row .switch button{padding:6px 11px}footer{line-height:1.7}}
+@media(max-width:380px){.versions button{padding:5px 4px;gap:4px}.loop{gap:4px;font-size:12px}.row{gap:5px}.row .switch button{padding:6px 7px}#save{font-size:12px}.top a{font-size:12px}.top p{font-size:12px}}
+@media(max-width:349px){.versions span{font-size:11px}.versions button{padding:5px 3px;gap:3px}.top a{display:none}}
+@media(max-width:730px) and (min-height:540px){
+ section>div:first-child{display:contents}
+ .player{position:sticky;top:0;z-index:1;padding:3px 0 12px;background:#f7f4ea;border-bottom:1px solid #b5c0b8}
+ .rack{margin-top:15px}
+ html{scroll-padding-top:228px}
+}
+.meter{display:grid;gap:1px;justify-items:end}
+#format{font-weight:650;font-size:12px;letter-spacing:.06em;color:var(--ink)}
+</style></head>
+<body><main>
+<header><div><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M2 21a2 2 0 0 1 4 0v7a2 2 0 0 1-4 0zm8-9a2 2 0 0 1 4 0v24a2 2 0 0 1-4 0zm8 5a2 2 0 0 1 4 0v14a2 2 0 0 1-4 0zm8-11a2 2 0 0 1 4 0v36a2 2 0 0 1-4 0zm8 9a2 2 0 0 1 4 0v18a2 2 0 0 1-4 0zm8 6a2 2 0 0 1 4 0v6a2 2 0 0 1-4 0z"/></svg><h1>字有引力 · 声音图鉴</h1><small>TYPE FLOAT　/　09.5</small></div><a href="互动预览.html">去试玩 ↗</a></header>
+<section><div>
+<div class="art"><img id="hero" alt=""><span class="tag" id="tag"></span></div>
+<div class="top"><div aria-live="polite"><h2 id="title"></h2><p id="desc"></p></div><a id="go">试玩这款 ↗</a></div>
+<div class="player">
+<div class="comp">
+<div class="versions" role="group" aria-label="同一句话比较两个版本">
+<button id="old" aria-label="A 上版 V9.4 立体声" aria-pressed="false" aria-keyshortcuts="A"><b>A</b>上版<span>V9.4</span></button>
+<button id="fresh" aria-label="B 新版 V9.5 立体声" aria-pressed="true" aria-keyshortcuts="B"><b>B</b>新版<span>V9.5</span></button>
+</div>
+<label class="loop" title="按试听片段估算响度，只衰减较响的一版"><input id="match" type="checkbox" checked>平衡响度</label>
+</div>
+<div class="actions"><button class="play" aria-label="播放" id="play"><svg viewBox="0 0 24 24"><path id="shape" d="M5 2v20l17-10Z"/></svg></button>
+<div class="waves"><svg id="wave" viewBox="0 0 528 100" preserveAspectRatio="none" aria-hidden="true"></svg><input id="seek" type="range" aria-label="播放进度" step="0.001" min="0" value="0"></div>
+<div class="meter"><span id="format"></span><time id="time"></time></div></div>
+<div class="row"><div class="words" aria-label="今天就到这里！" id="chars"></div><label class="loop"><input id="all" type="checkbox">连续试听</label></div>
+<div class="row"><div class="switch"><button aria-pressed="true" id="fire">只听出字</button><button aria-pressed="false" id="full">含装填和扳机</button></div><a id="save" title="保存当前版本的完整原声">保存新版 WAV ↓</a></div>
+</div></div><div class="rack" id="rack"></div></section>
+<footer><span>新版起音更轻，字间少了杂响，连读更自然。按 A、B 键原位听比，拖动波形可定位。下载保留立体声原声。</span><a href="源码/采样来源.md">采样来源 ↗</a></footer>
+</main><script>
+const tracks=__LIB__, $=id=>document.getElementById(id)
+let index=0,edition=1,whole=false,frame=0,start=0,bars=[]
+let ctx=null,active=null,cursor=0,buffer=null
+$('chars').innerHTML=Array.from('今天就到这里！',c=>'<span>'+c+'</span>').join('')
+for(let i=0;i<6;i++){
+ const group=document.createElement('div')
+ group.innerHTML='<h3><span class="no">0'+(i+1)+'</span>'+tracks[i*2].model+'</h3><div class="pair"></div>'
+ for(const j of [i*2,i*2+1]){
+   const t=tracks[j],b=document.createElement('button')
+   b.className='choice';b.innerHTML='<img alt="" src="'+t.img+'">'+t.skin+'<b>'+t.id+'</b>'
+   b.onclick=()=>pick(j,true);group.lastChild.append(b)
+ }
+ $('rack').append(group)
+}
+const choices=Array.from(document.querySelectorAll('.choice'))
+// Both takes share one source and one sample clock. Switching never seeks,
+// reloads, or tries to keep independently playing media elements in sync.
+function prepare(){
+ if(!ctx)ctx=new AudioContext({latencyHint:'interactive'})
+ if(ctx.state!=='running')ctx.resume().catch(()=>{$('desc').textContent='请再次点击播放。'})
+ if(buffer)return
+ // The source stores L/R for A, then L/R for B. Decode PCM directly to keep
+ // the original sample positions and avoid any surround downmix.
+ const t=tracks[index],paired=ctx.createBuffer(4,Math.round(t.duration*44100),44100)
+ t.takes.forEach((take,i)=>{
+    const bytes=atob(take.src.split(',')[1])
+    for(let c=0;c<take.channels;c++){
+      const out=paired.getChannelData(i*2+c)
+      for(let n=0,k=44+2*c;n<out.length;n++,k+=2*take.channels){
+        const a=bytes.charCodeAt(k)|bytes.charCodeAt(k+1)<<8
+        out[n]=(a>32767?a-65536:a)/32768
+      }
+    }
+ })
+ buffer=paired
+}
+function position(){
+ return active?Math.min(tracks[index].duration,active.from+Math.max(0,ctx.currentTime-active.when)):cursor
+}
+function fade(param,amount,seconds){
+ const now=ctx.currentTime
+ if(typeof param.cancelAndHoldAtTime==='function')param.cancelAndHoldAtTime(now)
+ else{
+   const value=param.value
+   param.cancelScheduledValues(now)
+   param.setValueAtTime(value,now)
+ }
+ param.linearRampToValueAtTime(amount,now+seconds)
+}
+function level(i){
+ return i!==edition?0:$('match').checked?tracks[index].gains[whole?1:0][i]:1
+}
+function mix(){
+ if(active)active.faders.forEach((node,i)=>fade(node.gain,level(i),.032))
+}
+function stop(){
+ if(!active)return
+ cursor=position()
+ const {source,out}=active
+ active=null
+ fade(out.gain,0,.012)
+ source.stop(ctx.currentTime+.015)
+}
+function play(){
+ stop()
+ if(cursor<start||cursor>=tracks[index].duration-.001)cursor=start
+ try{prepare()}catch(e){$('desc').textContent='请用支持网页音频的浏览器打开。';return}
+ const source=ctx.createBufferSource(),splitter=ctx.createChannelSplitter(4),out=ctx.createGain()
+ source.buffer=buffer;source.connect(splitter);out.connect(ctx.destination)
+ // Preserve each original stereo image. Route one L/R pair per edition.
+ // The gain ramps operate on complete stereo pairs, never on panning.
+ const pairs=[ctx.createChannelMerger(2),ctx.createChannelMerger(2)]
+ const faders=pairs.map((pair,i)=>{
+   const node=ctx.createGain()
+   node.gain.value=level(i)
+   splitter.connect(pair,i*2,0);splitter.connect(pair,i*2+1,1)
+   pair.connect(node);node.connect(out)
+   return node
+ })
+ const when=ctx.currentTime
+ out.gain.setValueAtTime(0,when);out.gain.linearRampToValueAtTime(1,when+.012)
+ const voice={source,faders,out,when,from:cursor}
+ active=voice
+ source.onended=()=>{
+   for(const node of [source,splitter,...pairs,...faders,out])node.disconnect()
+   if(active!==voice)return
+   active=null;cursor=tracks[index].duration;icon();animate()
+   if($('all').checked&&index<tracks.length-1)pick(index+1,true)
+ }
+ source.start(when,cursor);icon();animate()
+}
+function paint(){
+ const track=tracks[index],t=track.takes[edition],time=position(),s=Math.max(0,time-start),d=track.duration-start
+ $('time').textContent=s.toFixed(1)+' / '+d.toFixed(1)
+ $('seek').value=s
+ bars.forEach((b,i)=>b.setAttribute('fill',i<bars.length*s/d?'#c64b29':'#9eaeaa'))
+ const n=t.shots.filter(m=>m<=time*1000).length
+ Array.from($('chars').children).forEach((v,i)=>v.className=i>=n?'':i===n-1&&time*1000<t.land?'now':'read')
+}
+function animate(){cancelAnimationFrame(frame);paint();if(active)frame=requestAnimationFrame(animate)}
+function icon(){
+ $('play').setAttribute('aria-label',active?'暂停':'播放')
+ $('shape').setAttribute('d',active?'M4 3h6v18H4zM14 3h6v18h-6z':'M5 2v20l17-10Z')
+}
+function showTake(){
+ const track=tracks[index],take=track.takes[edition]
+ $('old').setAttribute('aria-pressed',edition===0)
+ $('fresh').setAttribute('aria-pressed',edition===1)
+ $('format').textContent='立体声'
+ $('save').href=take.src
+ $('save').textContent='保存'+(edition?'新版':'上版')+' WAV ↓'
+ $('save').download=track.id+'-'+track.skin+'-V9.'+(edition?'5':'4')+'.wav'
+ $('seek').max=track.duration-start
+ const band=take.bands.slice(Math.floor(take.bands.length*start/track.duration))
+ $('wave').setAttribute('viewBox','0 0 '+band.length*4+' 100')
+ $('wave').innerHTML=band.map(([l,r],i)=>'<rect x="'+i*4+'" y="'+(50-l/2)+'" width="2.7" height="'+((l+r)/2)+'" rx="1.35"/>').join('')
+ bars=Array.from($('wave').children)
+ paint()
+}
+function compare(side){
+ edition=side
+ mix();showTake()
+ if(!active&&(cursor===start||cursor>=tracks[index].duration))play()
+}
+function pick(j,auto){
+ stop()
+ if(index!==j)buffer=null
+ index=j
+ const t=tracks[j];cursor=start=whole?0:t.start
+ $('hero').src=t.img;$('title').textContent=t.skin;$('desc').textContent=t.desc;$('tag').textContent=t.id+' / '+t.model
+ $('go').href='互动预览.html?model='+(j>>1)+'&skin='+j%2
+ choices.forEach((b,i)=>b.setAttribute('aria-pressed',i===j))
+ icon();showTake()
+ if(auto)play()
+}
+$('seek').oninput=()=>{
+ const auto=!!active
+ stop();cursor=Math.min(tracks[index].duration,start+Number($('seek').value))
+ if(auto&&cursor<tracks[index].duration-.001)play()
+ else{icon();animate()}
+}
+$('play').onclick=()=>{if(active){stop();icon();animate()}else play()}
+$('match').onchange=mix
+$('old').onclick=()=>compare(0);$('fresh').onclick=()=>compare(1)
+addEventListener('keydown',e=>{
+ if(e.isComposing||e.repeat||e.altKey||e.ctrlKey||e.metaKey)return
+ const k=e.key.toLowerCase()
+ if(k==='a'||k==='b'){e.preventDefault();compare(k==='a'?0:1)}
+})
+for(const mode of ['full','fire'])$(mode).onclick=()=>{
+ whole=mode==='full'
+ $('fire').setAttribute('aria-pressed',!whole)
+ $('full').setAttribute('aria-pressed',whole)
+ pick(index,!!active)
+}
+addEventListener('pagehide',()=>{stop();icon();animate()})
+pick(0,false)
+</script></body></html>
